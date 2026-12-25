@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#C4633F" />
+  <title>oral-coach · AI 搭档视频对练</title>
+  <link rel="stylesheet" href="static/css/style.css" />
+  <!-- Every library is served by our own FastAPI from static/vendor/ (no CDN; see vendor/README.md).
+       Live2D: pixi.js v8 + untitled-pixi-live2d-engine (+ the Live2D Cubism Core cached by the notebook),
+       loaded on demand by js/stage_live2d.js. 2D sprites: plain Canvas 2D (js/stage_sprite2d.js).
+       Legacy VRM: three.js + @pixiv/three-vrm (ES modules below). -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./static/vendor/three/build/three.module.js",
+      "three/addons/": "./static/vendor/three/examples/jsm/",
+      "@pixiv/three-vrm": "./static/vendor/three-vrm/three-vrm.module.min.js",
+      "marked": "./static/vendor/marked/marked.esm.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <section id="stage" aria-label="AI 搭档形象">
+      <div class="stage-glow"></div>
+      <div id="avatar-host" class="avatar-host"></div>
+      <div id="avatar-card" class="avatar-card" hidden></div>
+      <div id="stage-overlay" class="overlay">
+        <div class="spinner"></div>
+        <div id="stage-overlay-text">正在加载角色形象…</div>
+      </div>
+
+      <header id="topbar">
+        <div class="brand">
+          <span id="char-emoji" class="char-emoji">📖</span>
+          <div class="brand-text">
+            <div id="char-name" class="char-name">AI 搭档</div>
+            <div id="char-tagline" class="char-tagline"></div>
+          </div>
+        </div>
+        <div class="top-right">
+          <span id="placeholder-badge" class="badge" hidden title="还没放这个角色自己的 VRM，正在使用共享占位模型">占位模型</span>
+          <button type="button" id="texture-toggle" class="badge tex-toggle" hidden title="Live2D 贴图：2048 省流 / 4096 高清">2K</button>
+          <span id="status-pill" class="pill" data-state="idle">未连接</span>
+        </div>
+      </header>
+
+      <div id="renderer-switch" class="renderer-switch" role="tablist" aria-label="形象渲染方式" hidden></div>
+
+      <div id="subtitles" aria-live="polite">
+        <div id="sub-user" class="sub user" hidden></div>
+        <div id="sub-ai" class="sub ai" hidden></div>
+      </div>
+    </section>
+
+    <section id="panel">
+      <div id="char-cards" class="cards" role="tablist" aria-label="切换角色"></div>
+
+      <div class="row controls">
+        <div class="seg" id="mode-seg" role="tablist" aria-label="模式">
+          <button type="button" data-mode="coach" class="active" title="分段式：说完停顿后回复，后台静默记错">Coach</button>
+          <button type="button" data-mode="duplex" title="全双工：可以随时抢话打断（Moshi）">Duplex</button>
+        </div>
+        <label class="select-wrap">
+          <span>场景</span>
+          <select id="scenario-select" aria-label="练习场景"></select>
+        </label>
+      </div>
+
+      <div id="warmup" class="warmup" hidden>
+        <div class="warmup-text"></div>
+        <div class="warmup-bar"><span></span></div>
+      </div>
+
+      <div class="row main-actions">
+        <button type="button" id="call-btn" class="primary big">🎙️ 开始对话</button>
+        <button type="button" id="mute-btn" class="ghost" disabled>🔇 麦克风静音</button>
+        <button type="button" id="opener-btn" class="ghost coach-only">👋 让她先开场</button>
+      </div>
+
+      <div class="row">
+        <button type="button" id="finish-btn">📝 结束并复盘</button>
+        <button type="button" id="reset-btn" class="ghost">🆕 新会话</button>
+        <button type="button" id="history-btn" class="ghost">📚 历史复盘</button>
+      </div>
+
+      <details id="text-fallback" class="coach-only">
+        <summary>⌨️ 文本输入（网络拦截 WebRTC 时备用）</summary>
+        <form id="text-form" autocomplete="off">
+          <input id="text-input" type="text" placeholder="Type something in English…" enterkeyhint="send" />
+          <button type="submit">发送</button>
+        </form>
+      </details>
+
+      <div id="perf" class="perf duplex-only" data-status="warming" title="Moshi 每 80ms 音频帧的计算耗时">实时性：未开始</div>
+      <div id="hint" class="hint"></div>
+      <p class="foot">
+        <a href="../" target="_blank" rel="noopener">经典 Gradio 界面（备用）</a>
+        · 形象在浏览器本地渲染（Live2D / 2D 立绘），不占 Colab GPU · 对话中不纠错，结束后统一复盘
+      </p>
+      <p id="credit" class="credit"></p>
+    </section>
+  </div>
+
+  <div id="drawer" class="drawer" hidden>
+    <div class="drawer-card">
+      <div class="drawer-head">
+        <strong id="drawer-title">历史复盘</strong>
+        <button type="button" id="drawer-close" class="ghost small">✕ 关闭</button>
+      </div>
+      <div class="drawer-body">
+        <ul id="history-list" class="history-list"></ul>
+        <article id="report-view" class="report"></article>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <audio id="remote-audio" autoplay playsinline></audio>
+  <audio id="clip-audio" playsinline></audio>
+
+  <script type="module" src="static/js/main.js"></script>
+</body>
+</html>

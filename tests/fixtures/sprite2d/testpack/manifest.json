@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "testpack",
+  "display_name": "Test",
+  "name_en": "Test-chan",
+  "format": "png",
+  "canvas": {
+    "width": 120,
+    "height": 200
+  },
+  "anchor": {
+    "x": 0.5,
+    "y": 0.95
+  },
+  "face_box": {
+    "x": 30,
+    "y": 30,
+    "width": 60,
+    "height": 50
+  },
+  "eye_box": {
+    "x": 34,
+    "y": 36,
+    "width": 52,
+    "height": 14
+  },
+  "mouth_box": {
+    "x": 50,
+    "y": 62,
+    "width": 20,
+    "height": 12
+  },
+  "theme": {
+    "primary": "#3C6EE6"
+  },
+  "attribution": {
+    "artist": "oral-coach tests",
+    "license": "CC0-1.0",
+    "notes": "generated solid-colour fixture"
+  },
+  "base": "base.png",
+  "blink": {
+    "half": "blink_half.png",
+    "closed": "blink_closed.png"
+  },
+  "mouth": {
+    "half": "mouth_half.png",
+    "a": "mouth_a.png",
+    "i": "mouth_i.png",
+    "o": "mouth_o.png"
+  },
+  "expressions": {
+    "happy": "expr_happy.png",
+    "thinking": "expr_thinking.png",
+    "speechless": "expr_speechless.png",
+    "surprised": "expr_surprised.png",
+    "sad": "expr_sad.png",
+    "angry": "expr_angry.png",
+    "embarrassed": "expr_embarrassed.png"
+  },
+  "expression_capabilities": {
+    "happy": {
+      "has_blink": false,
+      "has_mouth": false,
+      "fallback_mouth_to_base": true,
+      "allow_base_blink": false
+    },
+    "thinking": {
+      "has_blink": false,
+      "has_mouth": false,
+      "fallback_mouth_to_base": true,
+      "allow_base_blink": true
+    },
+    "speechless": {
+      "has_blink": false,
+      "has_mouth": false,
+      "fallback_mouth_to_base": true,
+      "allow_base_blink": true
+    },
+    "surprised": {
+      "has_blink": false,
+      "has_mouth": false,
+      "fallback_mouth_to_base": true,
+      "allow_base_blink": true
+    },
+    "sad": {
+      "has_blink": false,
+      "has_mouth": false,
+      "fallback_mouth_to_base": true,
+      "allow_base_blink": true
+    },
+    "angry": {
+      "has_blink": false,
+      "has_mouth": false,
+      "fallback_mouth_to_base": true,
+      "allow_base_blink": true
+    },
+    "embarrassed": {
+      "has_blink": false,
+      "has_mouth": false,
+      "fallback_mouth_to_base": true,
+      "allow_base_blink": true
+    }
+  },
+  "parts": {
+    "base_without_parts": "parts/base_without_parts.png",
+    "items": [
+      {
+        "id": "star",
+        "file": "parts/star.png",
+        "pivot": [
+          10,
+          14
+        ],
+        "z_index": 1,
+        "sway_deg": 8,
+        "bob_px": 3,
+        "period_s": 2.5
+      }
+    ]
+  }
+}

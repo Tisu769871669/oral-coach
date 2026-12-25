@@ -1,0 +1,1883 @@
+{
+ "about": "Recorded results, no model runs in the demo. Features: L4 run of 2026-12-11; scores: eval/heads on those features. Learner audio and expert scores: speechocean762 (CC BY 4.0). See demo/README.md.",
+ "phoneme_model": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+ "head": "20261211-182704-mlp-wav2vec2-lv-60-d8cabb6a",
+ "clips": [
+  {
+   "id": "so762-1069",
+   "row": 1069,
+   "text": "Aim as high as you can.",
+   "speaker": "2002",
+   "age": 28,
+   "audio": "learner-1069.wav",
+   "audio_s": 2.64,
+   "reference_audio": "reference-1069.wav",
+   "reference_s": 1.7,
+   "wave": {
+    "learner": [
+     0.03,
+     0.04,
+     0.03,
+     0.03,
+     0.03,
+     0.03,
+     0.03,
+     0.03,
+     0.26,
+     0.69,
+     0.78,
+     0.78,
+     0.66,
+     0.5,
+     0.54,
+     0.4,
+     0.24,
+     0.18,
+     0.44,
+     1.0,
+     0.76,
+     0.62,
+     0.34,
+     0.37,
+     0.29,
+     0.4,
+     0.11,
+     0.1,
+     0.32,
+     0.29,
+     0.19,
+     0.14,
+     0.09,
+     0.11,
+     0.06,
+     0.03,
+     0.03,
+     0.02,
+     0.04,
+     0.03
+    ],
+    "reference": [
+     0.0,
+     0.0,
+     0.0,
+     0.43,
+     0.88,
+     0.96,
+     1.0,
+     0.84,
+     0.51,
+     0.64,
+     0.53,
+     0.49,
+     0.14,
+     0.15,
+     0.51,
+     0.81,
+     0.69,
+     0.67,
+     0.71,
+     0.54,
+     0.35,
+     0.4,
+     0.41,
+     0.03,
+     0.11,
+     0.44,
+     0.48,
+     0.27,
+     0.19,
+     0.14,
+     0.15,
+     0.16,
+     0.05,
+     0.01,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "expert": {
+    "accuracy": 10.0,
+    "fluency": 10.0,
+    "total": 9.0
+   },
+   "result": {
+    "overall": 85,
+    "accuracy": 88,
+    "fluency": 90,
+    "completeness": 100,
+    "wpm": 231,
+    "words": [
+     {
+      "w": "Aim",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "eɪ",
+        "heard": "eɪ",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "m",
+        "heard": "m",
+        "status": "ok",
+        "score": 97,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "as",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "æ",
+        "heard": "æ",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "z",
+        "heard": "z",
+        "status": "ok",
+        "score": 90,
+        "expert": 1.8,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "high",
+      "score": 99,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "h",
+        "heard": "h",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "aɪ",
+        "heard": "aɪ",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "as",
+      "score": 99,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "æ",
+        "heard": "ɐ",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "z",
+        "heard": "z",
+        "status": "ok",
+        "score": 98,
+        "expert": 1.8,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "you",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "j",
+        "heard": "j",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "uː",
+        "heard": "uː",
+        "status": "ok",
+        "score": 94,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "can",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "k",
+        "heard": "k",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "æ",
+        "heard": "æ",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "n",
+        "heard": "n",
+        "status": "ok",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     }
+    ],
+    "validated": true,
+    "validated_fluency": true,
+    "srs": {
+     "pass_threshold": 80,
+     "passed": true
+    },
+    "fluency_metrics": {
+     "wpm": 231,
+     "long_pauses": 0,
+     "mean_pause_s": 0.0
+    }
+   }
+  },
+  {
+   "id": "so762-543",
+   "row": 543,
+   "text": "I now know the answers to those questions.",
+   "speaker": "1037",
+   "age": 35,
+   "audio": "learner-543.wav",
+   "audio_s": 3.38,
+   "reference_audio": "reference-543.wav",
+   "reference_s": 2.64,
+   "wave": {
+    "learner": [
+     0.01,
+     0.01,
+     0.01,
+     0.01,
+     0.02,
+     0.01,
+     0.07,
+     0.69,
+     0.72,
+     1.0,
+     0.8,
+     0.72,
+     0.81,
+     0.68,
+     0.58,
+     0.83,
+     0.8,
+     0.6,
+     0.49,
+     0.41,
+     0.43,
+     0.21,
+     0.21,
+     0.89,
+     0.62,
+     0.22,
+     0.36,
+     0.26,
+     0.21,
+     0.18,
+     0.27,
+     0.73,
+     0.15,
+     0.03,
+     0.01,
+     0.01,
+     0.01,
+     0.01,
+     0.01,
+     0.03
+    ],
+    "reference": [
+     0.0,
+     0.0,
+     0.15,
+     0.87,
+     0.97,
+     0.85,
+     0.67,
+     0.75,
+     1.0,
+     0.72,
+     0.69,
+     0.47,
+     0.62,
+     0.21,
+     0.4,
+     0.53,
+     0.38,
+     0.27,
+     0.35,
+     0.34,
+     0.21,
+     0.2,
+     0.31,
+     0.52,
+     0.4,
+     0.24,
+     0.06,
+     0.51,
+     0.56,
+     0.26,
+     0.13,
+     0.23,
+     0.13,
+     0.14,
+     0.22,
+     0.17,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "expert": {
+    "accuracy": 9.0,
+    "fluency": 9.0,
+    "total": 8.0
+   },
+   "result": {
+    "overall": 84,
+    "accuracy": 88,
+    "fluency": 93,
+    "completeness": 100,
+    "wpm": 235,
+    "words": [
+     {
+      "w": "I",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "aɪ",
+        "heard": "aɪ",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "now",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "n",
+        "heard": "n",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "aʊ",
+        "heard": "aʊ",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "know",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "n",
+        "heard": "n",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "oʊ",
+        "heard": "oʊ",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "the",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "ð",
+        "heard": "ð",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ə",
+        "heard": "ɪ",
+        "status": "ok",
+        "score": 91,
+        "expert": null,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "answers",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "æ",
+        "heard": "æ",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "n",
+        "heard": "n",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "s",
+        "heard": "s",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɚ",
+        "heard": "ɚ",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "z",
+        "heard": "z",
+        "status": "ok",
+        "score": 81,
+        "expert": 1.8,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "to",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "t",
+        "heard": "t",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "uː",
+        "heard": "ə",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "those",
+      "score": 99,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "ð",
+        "heard": "ð",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "oʊ",
+        "heard": "oʊ",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "z",
+        "heard": "z",
+        "status": "ok",
+        "score": 88,
+        "expert": 1.8,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "questions",
+      "score": 99,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "k",
+        "heard": "k",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "w",
+        "heard": "w",
+        "status": "ok",
+        "score": 96,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɛ",
+        "heard": "ɛ",
+        "status": "ok",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "s",
+        "heard": "s",
+        "status": "ok",
+        "score": 97,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "tʃ",
+        "heard": "tʃ",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ə",
+        "heard": "ə",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "n",
+        "heard": "n",
+        "status": "ok",
+        "score": 97,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "z",
+        "heard": "z",
+        "status": "ok",
+        "score": 83,
+        "expert": 1.8,
+        "expert_heard": null
+       }
+      ]
+     }
+    ],
+    "validated": true,
+    "validated_fluency": true,
+    "srs": {
+     "pass_threshold": 80,
+     "passed": true
+    },
+    "fluency_metrics": {
+     "wpm": 235,
+     "long_pauses": 0,
+     "mean_pause_s": 0.0
+    }
+   }
+  },
+  {
+   "id": "so762-2426",
+   "row": 2426,
+   "text": "I would never have left.",
+   "speaker": "9633",
+   "age": 21,
+   "audio": "learner-2426.wav",
+   "audio_s": 5.36,
+   "reference_audio": "reference-2426.wav",
+   "reference_s": 1.7,
+   "wave": {
+    "learner": [
+     0.05,
+     0.04,
+     0.05,
+     0.38,
+     0.88,
+     0.81,
+     0.72,
+     0.35,
+     0.51,
+     0.67,
+     0.45,
+     0.56,
+     0.56,
+     0.24,
+     0.05,
+     0.04,
+     0.77,
+     0.91,
+     0.8,
+     0.9,
+     0.8,
+     0.4,
+     0.79,
+     0.78,
+     0.38,
+     0.79,
+     0.76,
+     0.55,
+     0.13,
+     0.11,
+     0.33,
+     1.0,
+     0.7,
+     0.29,
+     0.13,
+     0.24,
+     0.07,
+     0.03,
+     0.02,
+     0.02
+    ],
+    "reference": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.48,
+     0.77,
+     0.94,
+     0.61,
+     0.62,
+     0.75,
+     0.18,
+     1.0,
+     0.92,
+     0.92,
+     0.79,
+     0.86,
+     0.13,
+     0.71,
+     0.65,
+     0.29,
+     0.38,
+     0.54,
+     0.1,
+     0.13,
+     0.3,
+     0.51,
+     0.55,
+     0.26,
+     0.13,
+     0.07,
+     0.11,
+     0.1,
+     0.38,
+     0.16,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "expert": {
+    "accuracy": 7.0,
+    "fluency": 7.0,
+    "total": 7.0
+   },
+   "result": {
+    "overall": 50,
+    "accuracy": 55,
+    "fluency": 57,
+    "completeness": 100,
+    "wpm": 71,
+    "words": [
+     {
+      "w": "I",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "aɪ",
+        "heard": "æ",
+        "status": "substituted",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "would",
+      "score": 85,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "w",
+        "heard": "",
+        "status": "deleted",
+        "score": 83,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ʊ",
+        "heard": "uː",
+        "status": "substituted",
+        "score": 96,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "d",
+        "heard": "d",
+        "status": "ok",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "never",
+      "score": 99,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "n",
+        "heard": "n",
+        "status": "ok",
+        "score": 95,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɛ",
+        "heard": "ɛ",
+        "status": "ok",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "v",
+        "heard": "v",
+        "status": "ok",
+        "score": 96,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɚ",
+        "heard": "ɚ",
+        "status": "ok",
+        "score": 97,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "have",
+      "score": 30,
+      "expert": 3.0,
+      "phonemes": [
+       {
+        "ipa": "h",
+        "heard": "h",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "æ",
+        "heard": "æ",
+        "status": "ok",
+        "score": 96,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "v",
+        "heard": "d",
+        "status": "substituted",
+        "score": 8,
+        "expert": 0.0,
+        "expert_heard": "d"
+       }
+      ]
+     },
+     {
+      "w": "left",
+      "score": 81,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "l",
+        "heard": "l",
+        "status": "ok",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɛ",
+        "heard": "ɛ",
+        "status": "ok",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "f",
+        "heard": "f",
+        "status": "ok",
+        "score": 96,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "t",
+        "heard": "t",
+        "status": "ok",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     }
+    ],
+    "validated": true,
+    "validated_fluency": true,
+    "srs": {
+     "pass_threshold": 80,
+     "passed": false
+    },
+    "fluency_metrics": {
+     "wpm": 71,
+     "long_pauses": 0,
+     "mean_pause_s": 0.38
+    }
+   }
+  },
+  {
+   "id": "so762-372",
+   "row": 372,
+   "text": "What is the best month of the year?",
+   "speaker": "0457",
+   "age": 21,
+   "audio": "learner-372.wav",
+   "audio_s": 3.45,
+   "reference_audio": "reference-372.wav",
+   "reference_s": 2.02,
+   "wave": {
+    "learner": [
+     0.01,
+     0.01,
+     0.02,
+     0.01,
+     0.01,
+     0.02,
+     0.15,
+     0.82,
+     0.43,
+     0.48,
+     0.73,
+     0.31,
+     0.68,
+     1.0,
+     0.15,
+     0.63,
+     0.71,
+     0.24,
+     0.29,
+     0.83,
+     0.72,
+     0.22,
+     0.08,
+     0.01,
+     0.69,
+     0.26,
+     0.12,
+     0.31,
+     0.61,
+     0.35,
+     0.46,
+     0.86,
+     0.73,
+     0.22,
+     0.05,
+     0.03,
+     0.01,
+     0.01,
+     0.01,
+     0.03
+    ],
+    "reference": [
+     0.0,
+     0.0,
+     0.0,
+     0.22,
+     0.53,
+     1.0,
+     0.77,
+     0.69,
+     0.54,
+     0.51,
+     0.27,
+     0.79,
+     0.14,
+     0.01,
+     0.79,
+     0.76,
+     0.33,
+     0.43,
+     0.23,
+     0.4,
+     0.79,
+     0.67,
+     0.42,
+     0.08,
+     0.42,
+     0.14,
+     0.44,
+     0.35,
+     0.35,
+     0.56,
+     0.36,
+     0.22,
+     0.17,
+     0.11,
+     0.05,
+     0.01,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "expert": {
+    "accuracy": 6.0,
+    "fluency": 7.0,
+    "total": 5.0
+   },
+   "result": {
+    "overall": 64,
+    "accuracy": 65,
+    "fluency": 80,
+    "completeness": 100,
+    "wpm": 229,
+    "words": [
+     {
+      "w": "What",
+      "score": 99,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "w",
+        "heard": "w",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ʌ",
+        "heard": "ʌ",
+        "status": "ok",
+        "score": 99,
+        "expert": 1.6,
+        "expert_heard": null
+       },
+       {
+        "ipa": "t",
+        "heard": "t",
+        "status": "ok",
+        "score": 99,
+        "expert": 1.2,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "is",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "ɪ",
+        "heard": "ɪ",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "z",
+        "heard": "z",
+        "status": "ok",
+        "score": 93,
+        "expert": 1.8,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "the",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "ð",
+        "heard": "ð",
+        "status": "ok",
+        "score": 97,
+        "expert": 1.6,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ə",
+        "heard": "ə",
+        "status": "ok",
+        "score": 98,
+        "expert": 1.6,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "best",
+      "score": 96,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "b",
+        "heard": "b",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɛ",
+        "heard": "eɪ",
+        "status": "substituted",
+        "score": 87,
+        "expert": 1.2,
+        "expert_heard": null
+       },
+       {
+        "ipa": "s",
+        "heard": "s",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "t",
+        "heard": "t",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "month",
+      "score": 28,
+      "expert": 5.0,
+      "phonemes": [
+       {
+        "ipa": "m",
+        "heard": "m",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ʌ",
+        "heard": "oʊ",
+        "status": "substituted",
+        "score": 43,
+        "expert": 0.4,
+        "expert_heard": "ɔː"
+       },
+       {
+        "ipa": "n",
+        "heard": "s",
+        "status": "substituted",
+        "score": 17,
+        "expert": 1.2,
+        "expert_heard": null
+       },
+       {
+        "ipa": "θ",
+        "heard": "t",
+        "status": "substituted",
+        "score": 49,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "of",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "ʌ",
+        "heard": "ʌ",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "v",
+        "heard": "v",
+        "status": "ok",
+        "score": 98,
+        "expert": 1.8,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "the",
+      "score": 100,
+      "expert": 3.0,
+      "phonemes": [
+       {
+        "ipa": "ð",
+        "heard": "l",
+        "status": "substituted",
+        "score": 91,
+        "expert": 0.8,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ə",
+        "heard": "ə",
+        "status": "ok",
+        "score": 97,
+        "expert": 1.6,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "year",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "j",
+        "heard": "iː",
+        "status": "substituted",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɪɹ",
+        "heard": "iː",
+        "status": "substituted",
+        "score": 96,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     }
+    ],
+    "validated": true,
+    "validated_fluency": true,
+    "srs": {
+     "pass_threshold": 80,
+     "passed": false
+    },
+    "fluency_metrics": {
+     "wpm": 229,
+     "long_pauses": 0,
+     "mean_pause_s": 0.0
+    }
+   }
+  },
+  {
+   "id": "so762-2349",
+   "row": 2349,
+   "text": "And I never thought a thing.",
+   "speaker": "9623",
+   "age": 21,
+   "audio": "learner-2349.wav",
+   "audio_s": 5.04,
+   "reference_audio": "reference-2349.wav",
+   "reference_s": 1.78,
+   "wave": {
+    "learner": [
+     0.01,
+     0.01,
+     0.01,
+     0.06,
+     0.72,
+     0.6,
+     0.58,
+     0.55,
+     0.44,
+     0.37,
+     0.42,
+     0.38,
+     0.52,
+     0.8,
+     0.98,
+     0.54,
+     0.63,
+     0.69,
+     0.26,
+     0.03,
+     0.01,
+     0.02,
+     0.13,
+     0.2,
+     0.44,
+     1.0,
+     0.87,
+     0.51,
+     0.17,
+     0.4,
+     0.57,
+     0.41,
+     0.44,
+     0.39,
+     0.63,
+     0.18,
+     0.02,
+     0.01,
+     0.01,
+     0.01
+    ],
+    "reference": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.24,
+     0.94,
+     0.7,
+     0.77,
+     0.73,
+     0.94,
+     1.0,
+     0.88,
+     0.78,
+     0.71,
+     0.66,
+     0.14,
+     0.62,
+     0.49,
+     0.2,
+     0.02,
+     0.39,
+     0.5,
+     0.49,
+     0.31,
+     0.32,
+     0.12,
+     0.04,
+     0.3,
+     0.31,
+     0.17,
+     0.1,
+     0.1,
+     0.1,
+     0.02,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "expert": {
+    "accuracy": 3.0,
+    "fluency": 5.0,
+    "total": 3.0
+   },
+   "result": {
+    "overall": 40,
+    "accuracy": 43,
+    "fluency": 53,
+    "completeness": 33,
+    "wpm": 92,
+    "words": [
+     {
+      "w": "And",
+      "score": 39,
+      "expert": 3.0,
+      "phonemes": [
+       {
+        "ipa": "æ",
+        "heard": "l",
+        "status": "substituted",
+        "score": 84,
+        "expert": null,
+        "expert_heard": null
+       },
+       {
+        "ipa": "n",
+        "heard": "",
+        "status": "deleted",
+        "score": 12,
+        "expert": 0.0,
+        "expert_heard": ""
+       },
+       {
+        "ipa": "d",
+        "heard": "",
+        "status": "deleted",
+        "score": 85,
+        "expert": 1.6,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "I",
+      "score": 99,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "aɪ",
+        "heard": "ɑː",
+        "status": "substituted",
+        "score": 87,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "never",
+      "score": 99,
+      "expert": 3.0,
+      "phonemes": [
+       {
+        "ipa": "n",
+        "heard": "n",
+        "status": "ok",
+        "score": 93,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɛ",
+        "heard": "ɔ",
+        "status": "substituted",
+        "score": 72,
+        "expert": 0.4,
+        "expert_heard": "ɑː"
+       },
+       {
+        "ipa": "v",
+        "heard": "v",
+        "status": "weak",
+        "score": 95,
+        "expert": 1.6,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɚ",
+        "heard": "",
+        "status": "deleted",
+        "score": 60,
+        "expert": null,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "thought",
+      "score": 44,
+      "expert": 3.0,
+      "phonemes": [
+       {
+        "ipa": "θ",
+        "heard": "s",
+        "status": "substituted",
+        "score": 66,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɔː",
+        "heard": "",
+        "status": "deleted",
+        "score": 73,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "t",
+        "heard": "",
+        "status": "deleted",
+        "score": 68,
+        "expert": 0.8,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "a",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "eɪ",
+        "heard": "",
+        "status": "deleted",
+        "score": 81,
+        "expert": null,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "thing",
+      "score": 26,
+      "expert": 3.0,
+      "phonemes": [
+       {
+        "ipa": "θ",
+        "heard": "s",
+        "status": "substituted",
+        "score": 66,
+        "expert": 0.0,
+        "expert_heard": "s"
+       },
+       {
+        "ipa": "ɪ",
+        "heard": "",
+        "status": "deleted",
+        "score": 4,
+        "expert": 0.0,
+        "expert_heard": "ʌ"
+       },
+       {
+        "ipa": "ŋ",
+        "heard": "",
+        "status": "deleted",
+        "score": 79,
+        "expert": 0.4,
+        "expert_heard": null
+       }
+      ]
+     }
+    ],
+    "validated": true,
+    "validated_fluency": true,
+    "srs": {
+     "pass_threshold": 80,
+     "passed": false
+    },
+    "fluency_metrics": {
+     "wpm": 92,
+     "long_pauses": 0,
+     "mean_pause_s": 0.36
+    }
+   }
+  },
+  {
+   "id": "so762-2415",
+   "row": 2415,
+   "text": "I put them back on and left.",
+   "speaker": "9631",
+   "age": 26,
+   "audio": "learner-2415.wav",
+   "audio_s": 3.79,
+   "reference_audio": "reference-2415.wav",
+   "reference_s": 1.85,
+   "wave": {
+    "learner": [
+     0.07,
+     0.06,
+     0.02,
+     0.03,
+     0.01,
+     0.36,
+     1.0,
+     0.44,
+     0.11,
+     0.4,
+     0.16,
+     0.01,
+     0.68,
+     0.73,
+     0.49,
+     0.22,
+     0.01,
+     0.74,
+     0.24,
+     0.1,
+     0.02,
+     0.01,
+     0.9,
+     0.9,
+     0.5,
+     0.12,
+     0.54,
+     0.36,
+     0.22,
+     0.23,
+     0.72,
+     0.61,
+     0.15,
+     0.06,
+     0.04,
+     0.02,
+     0.01,
+     0.02,
+     0.01,
+     0.01
+    ],
+    "reference": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.53,
+     0.75,
+     0.09,
+     0.21,
+     0.6,
+     0.02,
+     0.55,
+     1.0,
+     0.62,
+     0.6,
+     0.45,
+     0.4,
+     0.34,
+     0.02,
+     0.15,
+     0.31,
+     0.37,
+     0.41,
+     0.41,
+     0.37,
+     0.33,
+     0.29,
+     0.38,
+     0.44,
+     0.27,
+     0.1,
+     0.05,
+     0.11,
+     0.05,
+     0.34,
+     0.04,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "expert": {
+    "accuracy": 3.0,
+    "fluency": 7.0,
+    "total": 3.0
+   },
+   "result": {
+    "overall": 70,
+    "accuracy": 75,
+    "fluency": 73,
+    "completeness": 100,
+    "wpm": 160,
+    "words": [
+     {
+      "w": "I",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "aɪ",
+        "heard": "aɪ",
+        "status": "ok",
+        "score": 100,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "put",
+      "score": 91,
+      "expert": 3.0,
+      "phonemes": [
+       {
+        "ipa": "p",
+        "heard": "p",
+        "status": "ok",
+        "score": 96,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ʊ",
+        "heard": "ɑː",
+        "status": "substituted",
+        "score": 90,
+        "expert": 0.4,
+        "expert_heard": "ʌ"
+       },
+       {
+        "ipa": "t",
+        "heard": "t",
+        "status": "weak",
+        "score": 90,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "them",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "ð",
+        "heard": "d",
+        "status": "substituted",
+        "score": 86,
+        "expert": 1.4,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɛ",
+        "heard": "ɛ",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "m",
+        "heard": "m",
+        "status": "ok",
+        "score": 88,
+        "expert": 1.6,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "back",
+      "score": 97,
+      "expert": 3.0,
+      "phonemes": [
+       {
+        "ipa": "b",
+        "heard": "b",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "æ",
+        "heard": "ɑː",
+        "status": "substituted",
+        "score": 84,
+        "expert": 0.8,
+        "expert_heard": null
+       },
+       {
+        "ipa": "k",
+        "heard": "k",
+        "status": "ok",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "on",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "ɔ",
+        "heard": "ɔ",
+        "status": "ok",
+        "score": 100,
+        "expert": null,
+        "expert_heard": null
+       },
+       {
+        "ipa": "n",
+        "heard": "ŋ",
+        "status": "substituted",
+        "score": 89,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "and",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "æ",
+        "heard": "ɛ",
+        "status": "substituted",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "n",
+        "heard": "n",
+        "status": "ok",
+        "score": 96,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "d",
+        "heard": "ə",
+        "status": "substituted",
+        "score": 97,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     },
+     {
+      "w": "left",
+      "score": 100,
+      "expert": 10.0,
+      "phonemes": [
+       {
+        "ipa": "l",
+        "heard": "l",
+        "status": "ok",
+        "score": 99,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "ɛ",
+        "heard": "aɪ",
+        "status": "substituted",
+        "score": 99,
+        "expert": 1.2,
+        "expert_heard": null
+       },
+       {
+        "ipa": "f",
+        "heard": "v",
+        "status": "substituted",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       },
+       {
+        "ipa": "t",
+        "heard": "t",
+        "status": "ok",
+        "score": 98,
+        "expert": 2.0,
+        "expert_heard": null
+       }
+      ]
+     }
+    ],
+    "validated": true,
+    "validated_fluency": true,
+    "srs": {
+     "pass_threshold": 80,
+     "passed": false
+    },
+    "fluency_metrics": {
+     "wpm": 160,
+     "long_pauses": 0,
+     "mean_pause_s": 0.0
+    }
+   }
+  }
+ ]
+}

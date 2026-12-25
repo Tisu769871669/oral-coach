@@ -1,0 +1,70 @@
+{
+  "phoneme_model": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+  "arch": "mlp",
+  "seed": 762,
+  "feature_version": "gopt-lite-f1",
+  "n_train": 2200,
+  "n_dev": 300,
+  "dev": {
+    "phone_pcc": 0.7318843482526173,
+    "word_accuracy_pcc": 0.7653128718008319,
+    "sentence_accuracy_pcc": 0.8876489698206329,
+    "sentence_fluency_pcc": 0.8857307139313119,
+    "sentence_prosodic_pcc": 0.8857168958685956,
+    "sentence_total_pcc": 0.8946363552621982,
+    "n_phones": 5350,
+    "n_words": 1969,
+    "n_utterances": 300,
+    "cpu_ms_per_utterance": 0.403
+  },
+  "dev_scores": {
+    "mlp": 0.8176,
+    "transformer": 0.8091
+  },
+  "torch_numpy_max_abs_diff": 8.531223316676773e-08,
+  "test_split": "test",
+  "test": {
+    "phone_pcc": 0.6656054583405168,
+    "word_accuracy_pcc": 0.6557313959955235,
+    "sentence_accuracy_pcc": 0.7895576359067766,
+    "sentence_fluency_pcc": 0.813958646199155,
+    "sentence_prosodic_pcc": 0.808377979533448,
+    "sentence_total_pcc": 0.8068417172359894,
+    "n_phones": 43927,
+    "n_words": 15951,
+    "n_utterances": 2498,
+    "cpu_ms_per_utterance": 0.419
+  },
+  "verdict": {
+    "pronunciation": true,
+    "fluency": true,
+    "enough_data": true,
+    "n_utterances": 2498,
+    "thresholds": {
+      "sentence_accuracy_pcc": 0.65,
+      "word_accuracy_pcc": 0.45,
+      "phone_pcc": 0.4,
+      "sentence_fluency_pcc": 0.55,
+      "min_utterances": 2000
+    }
+  },
+  "dumps": {
+    "train": "train_wav2vec2-lv-60-espeak-cv-ft.jsonl",
+    "test": "test_wav2vec2-lv-60-espeak-cv-ft.jsonl",
+    "train_info": {
+      "records": 2500,
+      "skipped": 0,
+      "inventory_hash": "c0c7a0b58a6ffd2c",
+      "n_inventory": 58
+    },
+    "test_info": {
+      "records": 2500,
+      "skipped": 2,
+      "inventory_hash": "c0c7a0b58a6ffd2c",
+      "n_inventory": 58
+    }
+  },
+  "version": "20261211-182704-mlp-wav2vec2-lv-60-d8cabb6a",
+  "head_sha256": "d8cabb6ad3a30466d7b2991420db1e267623fa5a6d4438a053039665b4c67157",
+  "head_bytes": 102302
+}

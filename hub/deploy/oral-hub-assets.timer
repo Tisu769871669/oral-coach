@@ -1,0 +1,10 @@
+# /etc/systemd/system/oral-hub-assets.timer
+[Unit]
+Description=oral-hub avatar asset sync, nightly at 04:30 Beijing time
+
+[Timer]
+OnCalendar=*-*-* 04:30:00 Asia/Shanghai
+Persistent=true
+
+[Install]
+WantedBy=timers.target

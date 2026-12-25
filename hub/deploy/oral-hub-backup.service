@@ -1,0 +1,14 @@
+# /etc/systemd/system/oral-hub-backup.service  (started by oral-hub-backup.timer)
+[Unit]
+Description=oral-hub nightly SQLite backup (.backup -> integrity_check -> gzip -> rclone)
+
+[Service]
+Type=oneshot
+User=oral
+Group=oral
+WorkingDirectory=/opt/oral-coach/hub
+EnvironmentFile=/etc/oral-hub/oral-hub.env
+ExecStart=/opt/oral-coach/hub/.venv/bin/python -m oral_hub.backup
+Nice=10
+IOSchedulingClass=idle
+UMask=0077

@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+oral_coach_data/
+*.egg-info/
+oral_coach/web/vendor/live2dcubismcore*.js
+# Live2D models / 2D sprite packs are personal-use assets: keep them on Drive, never in git
+oral_coach/web/avatars/*_live2d/
+oral_coach/web/avatars2d/
+out/
+webapp/screenshots/
+node_modules/
+webapp/dist/
+webapp/dev/.run/
+webapp/test-results/
+webapp/playwright-report/
+# proprietary Live2D code: bring your own copy (webapp/vendor/README.md)
+webapp/vendor/pixi/
+webapp/vendor/untitled-pixi-live2d-engine/
+oral_coach/web/vendor/pixi/
+oral_coach/web/vendor/untitled-pixi-live2d-engine/

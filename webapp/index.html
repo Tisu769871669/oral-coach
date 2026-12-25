@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN" data-char="maple">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#C4633F" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="开口" />
+  <meta name="description" content="和 AI 搭档视频通话练英语口语" />
+  <meta name="referrer" content="no-referrer" />
+  <title>开口</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/app.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/app-180.png" />
+  <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/call.css" />
+  <script type="module" src="js/main.js"></script>
+  <!-- @@PRELOAD_START -->
+  <link rel="modulepreload" href="js/api/adapt.js" />
+  <link rel="modulepreload" href="js/api/engine.js" />
+  <link rel="modulepreload" href="js/api/http.js" />
+  <link rel="modulepreload" href="js/api/hub.js" />
+  <link rel="modulepreload" href="js/api/idb.js" />
+  <link rel="modulepreload" href="js/api/index.js" />
+  <link rel="modulepreload" href="js/api/offline.js" />
+  <link rel="modulepreload" href="js/api/sse.js" />
+  <link rel="modulepreload" href="js/api/ulid.js" />
+  <link rel="modulepreload" href="js/audio.js" />
+  <link rel="modulepreload" href="js/call/rtc.js" />
+  <link rel="modulepreload" href="js/call/session.js" />
+  <link rel="modulepreload" href="js/engine_ctl.js" />
+  <link rel="modulepreload" href="js/icons.js" />
+  <link rel="modulepreload" href="js/pages/home.js" />
+  <link rel="modulepreload" href="js/pages/login.js" />
+  <link rel="modulepreload" href="js/stage/avatar.js" />
+  <link rel="modulepreload" href="js/stage/lipsync.js" />
+  <link rel="modulepreload" href="js/store.js" />
+  <link rel="modulepreload" href="js/ui.js" />
+  <!-- @@PRELOAD_END -->
+</head>
+<body>
+  <!-- oral-coach v4 · no build step: native ES modules, zero third-party requests.
+       Public shell only — everything private comes from /api/* after login. -->
+  <div id="app"><div class="boot" aria-hidden="true"></div></div>
+  <noscript><p style="padding:24px">开口需要启用 JavaScript。</p></noscript>
+</body>
+</html>

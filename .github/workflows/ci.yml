@@ -1,0 +1,42 @@
+name: tests
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # No GPU and no model weights anywhere. What this cannot cover: audio -> phoneme model,
+  # live conversation, and starting the engine on a cloud GPU.
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.12" }
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e ".[test]"
+      - run: python tools/evaluate.py --detail
+      - run: pytest -q
+  hub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.12" }
+      - run: pip install -e "hub[dev]"
+      - run: pytest -q
+        working-directory: hub
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: "22" }
+      - run: npm ci
+        working-directory: webapp
+      - run: npx playwright install --with-deps chromium
+        working-directory: webapp
+      - run: npm test
+        working-directory: webapp

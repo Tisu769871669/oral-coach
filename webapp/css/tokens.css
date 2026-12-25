@@ -1,0 +1,320 @@
+/* =====================================================================
+   oral-coach v4 · design tokens
+   One source of truth for colour, type, space, radius, elevation and motion.
+   Components only ever read these custom properties (never raw hex).
+   Character theme: <html data-char="maple|sage|iris|tide"> swaps the
+   --char-* group; everything accent-coloured derives from it via color-mix().
+   ===================================================================== */
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url("../fonts/dm-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/fraunces-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: light;
+
+  /* ---------------------------------------------------------- type */
+  /* Latin: bundled DM Sans (OFL). CJK: system fonts only (no multi-MB CJK webfont). */
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI Variable", "Segoe UI",
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC",
+    "Noto Sans SC", "Source Han Sans SC", sans-serif;
+  /* Display numerals + quoted "native" English: bundled Fraunces (OFL). */
+  --font-display: "Fraunces", "Iowan Old Style", "Songti SC", Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+
+  --fs-11: 0.6875rem; /* micro labels */
+  --fs-12: 0.75rem;   /* captions, chips */
+  --fs-13: 0.8125rem; /* secondary body */
+  --fs-15: 0.9375rem; /* body */
+  --fs-17: 1.0625rem; /* emphasized body, bubbles */
+  --fs-20: 1.25rem;   /* card titles */
+  --fs-24: 1.5rem;    /* section titles */
+  --fs-30: 1.875rem;  /* page titles */
+  --fs-40: 2.5rem;    /* stat numbers */
+  --fs-56: 3.5rem;    /* hero score */
+  --lh-tight: 1.15;
+  --lh-snug: 1.35;
+  --lh-body: 1.55;
+  --fw-regular: 420;
+  --fw-medium: 540;
+  --fw-semibold: 640;
+  --fw-bold: 740;
+  --tracking-tight: -0.015em;
+  --tracking-caps: 0.06em;
+
+  /* ---------------------------------------------------------- space (4pt) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --gutter: 20px;          /* page side padding on phones */
+  --content-max: 1180px;   /* desktop content width */
+  --tap: 44px;             /* minimum touch target */
+  --tap-lg: 56px;
+
+  /* ---------------------------------------------------------- radius */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-2xl: 36px;
+  --r-pill: 999px;
+
+  /* ---------------------------------------------------------- neutrals (light) */
+  --paper: #f7f5f2;        /* app background */
+  --surface-1: #ffffff;    /* cards */
+  --surface-2: #f1eee9;    /* wells, inputs, segmented tracks */
+  --surface-3: #e6e2db;    /* pressed, dividers on wells */
+  --line: rgba(31, 27, 22, 0.09);
+  --line-strong: rgba(31, 27, 22, 0.16);
+  --ink-1: #1d1a17;        /* primary text */
+  --ink-2: #5d5750;        /* secondary text */
+  --ink-3: #8d867d;        /* tertiary / placeholders */
+  --ink-inverse: #ffffff;
+  --scrim: rgba(18, 15, 12, 0.42);
+
+  /* ---------------------------------------------------------- status (reserved) */
+  --good: #12805c;
+  --good-soft: #e3f4ec;
+  --warn: #b26b00;
+  --warn-soft: #fdf0d9;
+  --bad: #c8382f;
+  --bad-soft: #fde7e4;
+  --info: #2f6fd6;
+  --info-soft: #e5eefc;
+
+  /* diff highlight (review rewrites) */
+  --diff-del: #c8382f;
+  --diff-del-bg: rgba(200, 56, 47, 0.1);
+  --diff-ins: #12805c;
+  --diff-ins-bg: rgba(18, 128, 92, 0.12);
+
+  /* pronunciation word colouring: good / ok / off */
+  --pron-good: #12805c;
+  --pron-ok: #b26b00;
+  --pron-bad: #c8382f;
+
+  /* chart palette (validated with the dataviz validator) */
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --series-4: #6a4ce2;
+  --grid: rgba(31, 27, 22, 0.08);
+
+  /* ---------------------------------------------------------- elevation */
+  --shadow-1: 0 1px 2px rgba(31, 27, 22, 0.06), 0 1px 1px rgba(31, 27, 22, 0.04);
+  --shadow-2: 0 4px 14px -4px rgba(31, 27, 22, 0.12), 0 2px 4px rgba(31, 27, 22, 0.05);
+  --shadow-3: 0 18px 44px -12px rgba(31, 27, 22, 0.24), 0 4px 10px rgba(31, 27, 22, 0.06);
+  --shadow-float: 0 22px 60px -16px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.18);
+  --ring-focus: 0 0 0 3px color-mix(in oklab, var(--accent) 38%, transparent);
+
+  /* ---------------------------------------------------------- motion */
+  --dur-1: 120ms;  /* press, hover */
+  --dur-2: 200ms;  /* small state changes */
+  --dur-3: 320ms;  /* sheets, popovers */
+  --dur-4: 520ms;  /* page, stage transitions */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.5, 1);
+
+  /* ---------------------------------------------------------- glass (call page) */
+  --glass-bg: rgba(20, 18, 24, 0.42);
+  --glass-bg-strong: rgba(20, 18, 24, 0.62);
+  --glass-line: rgba(255, 255, 255, 0.14);
+  --glass-blur: 22px;
+
+  /* ---------------------------------------------------------- safe areas */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --tabbar-h: 64px;
+
+  /* ---------------------------------------------------------- character theme (default: maple) */
+  --char-primary: #C4633F;
+  --char-secondary: #f3c9ae;
+  --char-text: #3b2418;
+  --char-g1: #fff6ef;
+  --char-g2: #f7dcc8;
+  --char-g3: #e9a98a;
+  --char-gradient: linear-gradient(160deg, var(--char-g1), var(--char-g2) 52%, var(--char-g3));
+  --char-ink-on: #ffffff;
+
+  /* derived accent family: never hand-picked per component */
+  --accent: var(--char-primary);
+  --accent-ink: color-mix(in oklab, var(--char-primary) 72%, #000);  /* text-safe on light */
+  --accent-soft: color-mix(in oklab, var(--char-primary) 12%, var(--surface-1));
+  --accent-softer: color-mix(in oklab, var(--char-primary) 6%, var(--surface-1));
+  --accent-line: color-mix(in oklab, var(--char-primary) 30%, transparent);
+  --accent-glow: color-mix(in oklab, var(--char-primary) 45%, transparent);
+}
+
+/* ---------------------------------------------------------------- characters
+   Values from oral_coach/characters/*.json (theme.primary / secondary / text /
+   stage_gradient). Iris additionally gets a 3-stop brand gradient for accents. */
+:root[data-char="maple"], [data-char-theme="maple"] {
+  --char-primary: #C4633F;
+  --char-secondary: #f3c9ae;
+  --char-text: #3b2418;
+  --char-g1: #fff6ef;
+  --char-g2: #f7dcc8;
+  --char-g3: #e9a98a;
+}
+:root[data-char="sage"], [data-char-theme="sage"] {
+  --char-primary: #3F8F74;
+  --char-secondary: #e9e9e9;
+  --char-text: #0d0d0d;
+  --char-g1: #f5f5f5;
+  --char-g2: #d9d9d9;
+  --char-g3: #0f3d33;
+}
+:root[data-char="iris"], [data-char-theme="iris"] {
+  --char-primary: #8A63D2;
+  --char-secondary: #f28dc0;
+  --char-text: #231a4a;
+  --char-g1: #6fa0f8;
+  --char-g2: #a88bef;
+  --char-g3: #f6b3d3;
+}
+:root[data-char="tide"], [data-char-theme="tide"] {
+  --char-primary: #2F7FB8;
+  --char-secondary: #8CC0E0;
+  --char-text: #0b1640;
+  --char-g1: #cfe0ff;
+  --char-g2: #6f8cff;
+  --char-g3: #1b2c7a;
+}
+
+/* Elements themed for a character other than the page's (thumbnails, cards in a picker)
+   must re-derive the accent family locally: custom properties resolve where defined. */
+[data-char-theme] {
+  --char-gradient: linear-gradient(160deg, var(--char-g1), var(--char-g2) 52%, var(--char-g3));
+  --accent: var(--char-primary);
+  --accent-ink: color-mix(in oklab, var(--char-primary) 72%, #000);
+  --accent-soft: color-mix(in oklab, var(--char-primary) 12%, var(--surface-1));
+  --accent-line: color-mix(in oklab, var(--char-primary) 30%, transparent);
+  --accent-glow: color-mix(in oklab, var(--char-primary) 45%, transparent);
+}
+
+/* ---------------------------------------------------------------- dark theme
+   Selected steps, not an automatic inversion. OS setting unless the user picked one. */
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --paper: #111013;
+    --surface-1: #1a191d;
+    --surface-2: #232227;
+    --surface-3: #2e2d33;
+    --line: rgba(255, 255, 255, 0.08);
+    --line-strong: rgba(255, 255, 255, 0.16);
+    --ink-1: #f2efea;
+    --ink-2: #b4aea6;
+    --ink-3: #807a73;
+    --scrim: rgba(0, 0, 0, 0.6);
+    --good: #3cc08e;
+    --good-soft: rgba(60, 192, 142, 0.14);
+    --warn: #e6a23c;
+    --warn-soft: rgba(230, 162, 60, 0.14);
+    --bad: #f0675d;
+    --bad-soft: rgba(240, 103, 93, 0.14);
+    --info: #6aa0f5;
+    --info-soft: rgba(106, 160, 245, 0.14);
+    --diff-del: #f0675d;
+    --diff-del-bg: rgba(240, 103, 93, 0.16);
+    --diff-ins: #3cc08e;
+    --diff-ins-bg: rgba(60, 192, 142, 0.16);
+    --pron-good: #3cc08e;
+    --pron-ok: #e6a23c;
+    --pron-bad: #f0675d;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --series-4: #9887ef;
+    --grid: rgba(255, 255, 255, 0.08);
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-2: 0 6px 18px -6px rgba(0, 0, 0, 0.6);
+    --shadow-3: 0 20px 50px -14px rgba(0, 0, 0, 0.7);
+    --accent-ink: color-mix(in oklab, var(--char-primary) 70%, #fff);
+    --accent-soft: color-mix(in oklab, var(--char-primary) 18%, var(--surface-1));
+    --accent-softer: color-mix(in oklab, var(--char-primary) 9%, var(--surface-1));
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #111013;
+  --surface-1: #1a191d;
+  --surface-2: #232227;
+  --surface-3: #2e2d33;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --ink-1: #f2efea;
+  --ink-2: #b4aea6;
+  --ink-3: #807a73;
+  --scrim: rgba(0, 0, 0, 0.6);
+  --good: #3cc08e;
+  --good-soft: rgba(60, 192, 142, 0.14);
+  --warn: #e6a23c;
+  --warn-soft: rgba(230, 162, 60, 0.14);
+  --bad: #f0675d;
+  --bad-soft: rgba(240, 103, 93, 0.14);
+  --info: #6aa0f5;
+  --info-soft: rgba(106, 160, 245, 0.14);
+  --diff-del: #f0675d;
+  --diff-del-bg: rgba(240, 103, 93, 0.16);
+  --diff-ins: #3cc08e;
+  --diff-ins-bg: rgba(60, 192, 142, 0.16);
+  --pron-good: #3cc08e;
+  --pron-ok: #e6a23c;
+  --pron-bad: #f0675d;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --series-4: #9887ef;
+  --grid: rgba(255, 255, 255, 0.08);
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-2: 0 6px 18px -6px rgba(0, 0, 0, 0.6);
+  --shadow-3: 0 20px 50px -14px rgba(0, 0, 0, 0.7);
+  --accent-ink: color-mix(in oklab, var(--char-primary) 70%, #fff);
+  --accent-soft: color-mix(in oklab, var(--char-primary) 18%, var(--surface-1));
+  --accent-softer: color-mix(in oklab, var(--char-primary) 9%, var(--surface-1));
+}
+
+/* ---------------------------------------------------------------- reduced motion
+   Durations collapse; looping ambience (aurora, rings, breathing) is switched off
+   per component with [data-motion="reduce"] / the media query. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 1ms;
+    --dur-2: 1ms;
+    --dur-3: 1ms;
+    --dur-4: 1ms;
+  }
+}
+:root[data-motion="reduce"] {
+  --dur-1: 1ms;
+  --dur-2: 1ms;
+  --dur-3: 1ms;
+  --dur-4: 1ms;
+}

@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oral-coach"
+version = "0.2.0"
+description = "English speaking coach: on-demand GPU engine with validated pronunciation scoring"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+dependencies = [
+    "numpy>=1.26,<2.3",
+]
+
+[project.optional-dependencies]
+coach = [
+    "gradio>=5.0,<6.0",
+    "fastrtc[vad]>=0.0.28",
+    "faster-whisper>=1.1.0",
+    "kokoro-onnx>=0.4.9",
+    "huggingface-hub>=0.25.0,<1.0.0",
+    "llama-cpp-python>=0.3.16",
+    "soundfile>=0.12.1",
+    "scipy>=1.11.0",
+]
+duplex = [
+    "moshi>=0.2.10",
+    "bitsandbytes>=0.45,<0.50",
+    "sphn>=0.2.0,<0.3.0",
+    "sentencepiece>=0.2.0,<0.3",
+]
+# v4 pronunciation assessment (wav2vec2 phoneme CTC + espeak-ng G2P)
+assess = [
+    "torch>=2.1",
+    "transformers>=4.45,<5",
+    "phonemizer-fork>=3.3",
+    "espeakng-loader>=0.2",
+]
+# Everything the test suite needs on a machine without a GPU or model weights. With torch
+# (CPU build is fine) the training tests run too, otherwise they are skipped.
+test = [
+    "pytest>=8.0",
+    "nbformat>=5.10",
+    "fastapi>=0.115",
+    "httpx>=0.27",
+    "pillow>=10.0",
+    "scipy>=1.11.0",
+    "soundfile>=0.12.1",
+    "phonemizer-fork>=3.3",
+    "espeakng-loader>=0.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["oral_coach*"]
+
+[tool.setuptools.package-data]
+oral_coach = ["web/*.html", "web/css/*", "web/js/*", "web/models/*", "web/avatars/*", "web/vendor/*.md", "web/vendor/**/*"]
+"oral_coach.characters" = ["*.json"]
+"oral_coach.assess" = ["*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"

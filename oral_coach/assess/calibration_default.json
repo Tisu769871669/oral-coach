@@ -1,0 +1,55 @@
+{
+  "name": "so762-train300-lv60-v1",
+  "phone_knots": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.05,
+      20.0
+    ],
+    [
+      0.2,
+      45.0
+    ],
+    [
+      0.5,
+      70.0
+    ],
+    [
+      0.8,
+      88.0
+    ],
+    [
+      0.95,
+      96.0
+    ],
+    [
+      1.0,
+      100.0
+    ]
+  ],
+  "word_min_weight": 0.1,
+  "word_knots": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      100.0,
+      100.0
+    ]
+  ],
+  "weak_posterior": 0.5,
+  "total_weights": {
+    "accuracy": 0.65,
+    "fluency": 0.25,
+    "completeness": 0.1
+  },
+  "source": "tools/bench_assess.py --split train --limit 300 --stride 8 (facebook/wav2vec2-lv-60-espeak-cv-ft, CPU); word_min_weight fitted, phone/word maps builtin",
+  "validated": false,
+  "validation": {
+    "status": "not validated: missed three of the four pass marks on the full test split (docs/evaluation.md)"
+  }
+}

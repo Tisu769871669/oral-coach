@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>设置口令 · oral-coach</title>
+<style>
+  :root { color-scheme: light dark; --c: #C4633F; }
+  body { font: 16px/1.6 system-ui, -apple-system, "PingFang SC", sans-serif; margin: 0; padding: 2rem 1.25rem;
+         padding-top: max(2rem, env(safe-area-inset-top)); }
+  main { max-width: 26rem; margin: 0 auto; }
+  h1 { font-size: 1.4rem; margin: 0 0 .25rem; }
+  p.lead { margin: 0 0 1.5rem; opacity: .75; }
+  label { display: block; font-weight: 600; margin: 1rem 0 .35rem; }
+  input { box-sizing: border-box; width: 100%; font: inherit; font-size: 17px; padding: .7rem .8rem;
+          border: 1px solid #8886; border-radius: .6rem; background: transparent; color: inherit; }
+  input:focus { outline: 2px solid var(--c); border-color: transparent; }
+  .hint { font-size: .85rem; opacity: .7; margin-top: .3rem; }
+  button { width: 100%; margin-top: 1.5rem; padding: .85rem; font: inherit; font-weight: 600; border: 0;
+           border-radius: .7rem; background: var(--c); color: #fff; min-height: 48px; }
+  button:disabled { opacity: .55; }
+  .msg { margin-top: 1rem; min-height: 1.5em; }
+  .msg.err { color: #c0392b; } .msg.ok { color: #1e8449; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">设置口令</h1>
+  <p class="lead" id="lead">第一次使用：填写部署时拿到的一次性设置码，再设一个自己的口令。</p>
+  <form id="form" autocomplete="on" novalidate>
+    <div id="code-row">
+      <label for="code">设置码</label>
+      <input id="code" name="code" autocomplete="one-time-code" autocapitalize="off" spellcheck="false" required>
+      <div class="hint">24 小时内有效，只能用一次。</div>
+    </div>
+    <div id="current-row" class="hidden">
+      <label for="current">当前口令</label>
+      <input id="current" name="current" type="password" autocomplete="current-password">
+    </div>
+    <label for="password">新口令</label>
+    <input id="password" name="password" type="password" autocomplete="new-password" minlength="12" required>
+    <div class="hint">至少 12 个字符，建议用一句只有你知道的话。</div>
+    <label for="password2">再输一遍</label>
+    <input id="password2" name="password2" type="password" autocomplete="new-password" minlength="12" required>
+    <button id="submit" type="submit">设置并登录</button>
+    <div id="msg" class="msg" role="status" aria-live="polite"></div>
+  </form>
+</main>
+<script src="/setup/account.js"></script>
+</body>
+</html>

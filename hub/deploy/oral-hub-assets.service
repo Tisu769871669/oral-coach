@@ -1,0 +1,13 @@
+# /etc/systemd/system/oral-hub-assets.service  (started by oral-hub-assets.timer, or by hand)
+[Unit]
+Description=oral-hub avatar assets: sync from Drive and prebuild (br/gzip, 2048 textures)
+
+[Service]
+Type=oneshot
+User=oral
+Group=oral
+WorkingDirectory=/opt/oral-coach/hub
+EnvironmentFile=/etc/oral-hub/oral-hub.env
+ExecStart=/opt/oral-coach/hub/.venv/bin/python -m oral_hub.assets sync
+Nice=15
+IOSchedulingClass=idle

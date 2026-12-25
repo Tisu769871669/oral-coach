@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oral-hub"
+version = "0.4.0"
+description = "oral-coach v4 cloud hub: PWA host, login, learning data, avatar assets, Colab engine control"
+requires-python = ">=3.11"
+license = { text = "GPL-3.0-or-later" }
+dependencies = [
+    "fastapi>=0.115,<1.0",
+    "uvicorn>=0.30,<1.0",
+    "argon2-cffi>=23.1",
+    "fsrs>=6.0,<7",
+    "httpx>=0.27,<1.0",
+    "python-multipart>=0.0.9",
+    "pillow>=10.0",
+    "brotli>=1.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+# colab-autolab itself is imported from ORAL_HUB_AUTOLAB_SRC (read-only checkout); these are its runtime deps.
+# keyrings.alt: on a headless Linux server there is no Secret Service / D-Bus keyring, so google-colab-cli
+# (through `keyring`) cannot read its stored OAuth credentials without a file-based backend.
+autolab = ["google-colab-cli>=0.8.1,<0.9", "keyrings.alt>=5.0"]
+
+[tool.setuptools.packages.find]
+include = ["oral_hub*"]
+
+[tool.setuptools.package-data]
+oral_hub = ["*.sql", "static/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

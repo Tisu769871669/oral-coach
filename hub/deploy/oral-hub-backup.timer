@@ -1,0 +1,11 @@
+# /etc/systemd/system/oral-hub-backup.timer
+[Unit]
+Description=oral-hub nightly backup at 03:30 Beijing time
+
+[Timer]
+OnCalendar=*-*-* 03:30:00 Asia/Shanghai
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

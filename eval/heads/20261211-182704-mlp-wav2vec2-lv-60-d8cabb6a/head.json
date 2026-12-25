@@ -1,0 +1,16 @@
+{
+  "arch": "mlp",
+  "d": 64,
+  "emb": 16,
+  "feature_version": "gopt-lite-f1",
+  "inventory_hash": "c0c7a0b58a6ffd2c",
+  "n_inventory": 58,
+  "phoneme_model": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+  "utt_targets": [
+    "accuracy",
+    "fluency",
+    "prosodic",
+    "total"
+  ],
+  "version": "20261211-182704-mlp-wav2vec2-lv-60-d8cabb6a"
+}

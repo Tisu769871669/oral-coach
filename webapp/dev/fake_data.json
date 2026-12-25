@@ -1,0 +1,1694 @@
+{
+ "CALL_SCRIPT": [
+  {
+   "id": "a1",
+   "role": "ai",
+   "emotion": "relaxed",
+   "t": "19:32",
+   "text": "Hi there, it's lovely to hear from you. What's your day been like so far?",
+   "zh": "嗨，很高兴听到你的声音。你今天过得怎么样？"
+  },
+  {
+   "id": "u1",
+   "role": "user",
+   "t": "19:32",
+   "text": "It was busy. I have a meeting with my boss this morning and he very like my idea.",
+   "logged": 2
+  },
+  {
+   "id": "a2",
+   "role": "ai",
+   "emotion": "happy",
+   "t": "19:33",
+   "text": "Oh, that's wonderful! What was the idea he liked so much?",
+   "zh": "哇，太棒了！他那么喜欢的是什么点子？"
+  },
+  {
+   "id": "u2",
+   "role": "user",
+   "t": "19:33",
+   "text": "Is about make our app more faster for the old people.",
+   "logged": 2
+  },
+  {
+   "id": "a3",
+   "role": "ai",
+   "emotion": "thinking",
+   "t": "19:34",
+   "text": "That's such a thoughtful goal. How are you planning to make it faster, and are you looking forward to presenting it?",
+   "zh": "这个目标真贴心。你打算怎么让它更快？期待去做汇报吗？",
+   "target": "look forward to"
+  }
+ ],
+ "CATEGORY_LABEL": {
+  "tense": "时态",
+  "article": "冠词",
+  "collocation": "搭配",
+  "chinglish": "中式表达",
+  "preposition": "介词",
+  "agreement": "主谓一致",
+  "word_order": "语序",
+  "fluency": "流畅度",
+  "pron": "发音",
+  "other": "其他"
+ },
+ "CHARACTERS": [
+  {
+   "id": "maple",
+   "name": "小枫",
+   "nameEn": "Maple",
+   "renderer": "sprite2d",
+   "tagline": "温柔知性的大姐姐，会认真听你把话说完",
+   "voice": "af_heart · 0.97×",
+   "traits": [
+    "耐心",
+    "爱追问细节",
+    "适合慢热"
+   ]
+  },
+  {
+   "id": "sage",
+   "name": "阿青",
+   "nameEn": "Sage",
+   "renderer": "sprite2d",
+   "tagline": "冷静自信的效率派，说话干脆，偶尔逗你",
+   "voice": "bf_emma · 1.03×",
+   "traits": [
+    "干脆",
+    "英式口音",
+    "适合面试"
+   ]
+  },
+  {
+   "id": "iris",
+   "name": "小鸢",
+   "nameEn": "Iris",
+   "renderer": "sprite2d",
+   "tagline": "元气满满、闪闪发光，什么都觉得超有趣",
+   "voice": "af_nova · 1.06×",
+   "traits": [
+    "元气",
+    "语速快",
+    "适合闲聊"
+   ]
+  },
+  {
+   "id": "tide",
+   "name": "小汐",
+   "nameEn": "小汐",
+   "renderer": "live2d",
+   "tagline": "调皮懒萌的深海吃货，偶尔小毒舌",
+   "voice": "af_bella · 0.95×",
+   "traits": [
+    "慢悠悠",
+    "鲸鱼梗",
+    "Live2D"
+   ]
+  }
+ ],
+ "CHAR_EMOTIONS": {
+  "neutral": "",
+  "relaxed": "",
+  "happy": "happy",
+  "thinking": "thinking",
+  "surprised": "surprised",
+  "sad": "sad",
+  "embarrassed": "embarrassed",
+  "speechless": "speechless",
+  "error": "embarrassed"
+ },
+ "DICT": {
+  "lovely": {
+   "ipa": "/ˈlʌvli/",
+   "pos": "adj.",
+   "zh": "可爱的；令人愉快的；美好的",
+   "ex": "It's lovely to hear from you.",
+   "cefr": "A2"
+  },
+  "wonderful": {
+   "ipa": "/ˈwʌndərfl/",
+   "pos": "adj.",
+   "zh": "极好的；精彩的",
+   "ex": "That's wonderful news!",
+   "cefr": "A2"
+  },
+  "thoughtful": {
+   "ipa": "/ˈθɔːtfl/",
+   "pos": "adj.",
+   "zh": "体贴的；深思熟虑的",
+   "ex": "That's such a thoughtful goal.",
+   "cefr": "B1"
+  },
+  "goal": {
+   "ipa": "/ɡoʊl/",
+   "pos": "n.",
+   "zh": "目标；进球",
+   "ex": "What's your goal for this year?",
+   "cefr": "A2"
+  },
+  "planning": {
+   "ipa": "/ˈplænɪŋ/",
+   "pos": "v.",
+   "zh": "计划；打算（plan 的现在分词）",
+   "ex": "How are you planning to do it?",
+   "cefr": "A2"
+  },
+  "presenting": {
+   "ipa": "/prɪˈzentɪŋ/",
+   "pos": "v.",
+   "zh": "展示；做汇报（present 的现在分词）",
+   "ex": "I'm presenting it on Friday.",
+   "cefr": "B1"
+  },
+  "faster": {
+   "ipa": "/ˈfæstər/",
+   "pos": "adj.",
+   "zh": "更快的（fast 的比较级）",
+   "ex": "Make it faster.",
+   "cefr": "A1"
+  },
+  "idea": {
+   "ipa": "/aɪˈdiːə/",
+   "pos": "n.",
+   "zh": "主意；想法",
+   "ex": "What a great idea!",
+   "cefr": "A1"
+  },
+  "day": {
+   "ipa": "/deɪ/",
+   "pos": "n.",
+   "zh": "一天；白天",
+   "ex": "How was your day?",
+   "cefr": "A1"
+  },
+  "hear": {
+   "ipa": "/hɪr/",
+   "pos": "v.",
+   "zh": "听见；得知",
+   "ex": "Lovely to hear from you.",
+   "cefr": "A1"
+  }
+ },
+ "DUPLEX_SCRIPT": [
+  {
+   "role": "ai",
+   "text": "So what are you up to this weekend?"
+  },
+  {
+   "role": "user",
+   "text": "Maybe go hiking with my friends, if the weather is"
+  },
+  {
+   "role": "ai",
+   "text": "Oh nice, where?",
+   "overlap": true
+  },
+  {
+   "role": "user",
+   "text": "Uh, the mountains near the city. It's like two hours by car."
+  },
+  {
+   "role": "ai",
+   "text": "Two hours, that's a proper trip. Do you go often?"
+  }
+ ],
+ "ENGINE_STAGES": [
+  {
+   "key": "queue",
+   "label": "排队",
+   "est": "≈ 10 秒"
+  },
+  {
+   "key": "gpu",
+   "label": "申请 L4 GPU",
+   "est": "≈ 1 分钟"
+  },
+  {
+   "key": "deps",
+   "label": "安装依赖",
+   "est": "≈ 2 分钟"
+  },
+  {
+   "key": "weights",
+   "label": "加载模型权重",
+   "est": "≈ 2 分钟",
+   "detail": "从 Drive 读取 Qwen3 · Whisper · Kokoro · Moshi"
+  },
+  {
+   "key": "warmup",
+   "label": "模型预热",
+   "est": "≈ 2 分钟",
+   "detail": "大模型载入显存，首句不再卡顿"
+  },
+  {
+   "key": "ready",
+   "label": "就绪",
+   "est": ""
+  }
+ ],
+ "HELP_ME_SAY": {
+  "zh": "我最近在准备跳槽，但是还没想好去哪家公司",
+  "options": [
+   {
+    "level": "简单",
+    "en": "I'm getting ready to change jobs, but I haven't decided where to go yet."
+   },
+   {
+    "level": "地道",
+    "en": "I'm thinking about switching jobs, but I haven't made up my mind about where yet."
+   }
+  ],
+  "keywords": [
+   {
+    "w": "switch jobs",
+    "zh": "跳槽"
+   },
+   {
+    "w": "make up my mind",
+    "zh": "下定决心 / 想好"
+   }
+  ]
+ },
+ "IELTS_CUE": {
+  "part": 2,
+  "title": "Describe a skill you learned that took a long time.",
+  "bullets": [
+   "what the skill was",
+   "when and how you learned it",
+   "why it took so long",
+   "and explain how you feel about it now"
+  ]
+ },
+ "INTERRUPTED_LINE": {
+  "text": "Oh, I see! So the loading screen is the main—",
+  "zh": "哦，我明白了！所以加载页面是主要的——"
+ },
+ "LEVELS": [
+  {
+   "key": "A2",
+   "label": "A2",
+   "hint": "简单句、慢一点、多给提示"
+  },
+  {
+   "key": "B1",
+   "label": "B1",
+   "hint": "日常话题流畅交流"
+  },
+  {
+   "key": "B2",
+   "label": "B2",
+   "hint": "观点表达、自然追问"
+  },
+  {
+   "key": "C1",
+   "label": "C1",
+   "hint": "地道习语、快速反应"
+  }
+ ],
+ "LIVE_PARTIAL": "We want to reduce the, um, loading time by",
+ "PROGRESS": {
+  "week": {
+   "minutes": 155,
+   "minutesDelta": 18,
+   "words": 4812,
+   "wordsDelta": 11,
+   "sessions": 9
+  },
+  "total": {
+   "hours": 41.5,
+   "words": 63820,
+   "sessions": 132
+  },
+  "streak": 12,
+  "bestStreak": 21,
+  "cefr": {
+   "now": "B1+",
+   "next": "B2",
+   "pct": 62,
+   "history": [
+    [
+     "9 月",
+     2.1
+    ],
+    [
+     "10 月",
+     2.4
+    ],
+    [
+     "11 月",
+     2.7
+    ],
+    [
+     "12 月",
+     2.9
+    ]
+   ]
+  },
+  "daily": [
+   {
+    "d": "11/28",
+    "m": 18,
+    "today": false
+   },
+   {
+    "d": "11/29",
+    "m": 22,
+    "today": false
+   },
+   {
+    "d": "11/30",
+    "m": 0,
+    "today": false
+   },
+   {
+    "d": "12/1",
+    "m": 15,
+    "today": false
+   },
+   {
+    "d": "12/2",
+    "m": 26,
+    "today": false
+   },
+   {
+    "d": "12/3",
+    "m": 31,
+    "today": false
+   },
+   {
+    "d": "12/4",
+    "m": 12,
+    "today": false
+   },
+   {
+    "d": "12/5",
+    "m": 20,
+    "today": false
+   },
+   {
+    "d": "12/6",
+    "m": 24,
+    "today": false
+   },
+   {
+    "d": "12/7",
+    "m": 17,
+    "today": false
+   },
+   {
+    "d": "12/8",
+    "m": 28,
+    "today": false
+   },
+   {
+    "d": "12/9",
+    "m": 22,
+    "today": false
+   },
+   {
+    "d": "12/10",
+    "m": 25,
+    "today": false
+   },
+   {
+    "d": "12/11",
+    "m": 12,
+    "today": true
+   }
+  ],
+  "errorTrend": {
+   "weeks": [
+    "10/20",
+    "10/27",
+    "11/03",
+    "11/10",
+    "11/17",
+    "11/24",
+    "12/01",
+    "12/08"
+   ],
+   "series": [
+    {
+     "key": "tense",
+     "label": "时态",
+     "values": [
+      4.8,
+      4.5,
+      4.6,
+      4,
+      3.7,
+      3.5,
+      3,
+      2.8
+     ]
+    },
+    {
+     "key": "article",
+     "label": "冠词",
+     "values": [
+      3.6,
+      3.4,
+      3.1,
+      3.2,
+      2.7,
+      2.5,
+      2.4,
+      2.1
+     ]
+    },
+    {
+     "key": "collocation",
+     "label": "搭配",
+     "values": [
+      2.4,
+      2.6,
+      2.5,
+      2.3,
+      2.4,
+      2.2,
+      2,
+      1.9
+     ]
+    },
+    {
+     "key": "chinglish",
+     "label": "中式表达",
+     "values": [
+      2,
+      1.8,
+      1.9,
+      1.5,
+      1.4,
+      1.3,
+      1.1,
+      0.9
+     ]
+    }
+   ]
+  },
+  "wpm": [
+   92,
+   95,
+   94,
+   99,
+   101,
+   104,
+   103,
+   108
+  ],
+  "fillers": [
+   14,
+   13,
+   12,
+   12,
+   10,
+   9,
+   9,
+   7
+  ],
+  "calendar": [
+   {
+    "date": "2026-08-09T16:00:00.000Z",
+    "m": 25
+   },
+   {
+    "date": "2026-08-10T16:00:00.000Z",
+    "m": 14
+   },
+   {
+    "date": "2026-08-11T16:00:00.000Z",
+    "m": 23
+   },
+   {
+    "date": "2026-08-12T16:00:00.000Z",
+    "m": 36
+   },
+   {
+    "date": "2026-08-13T16:00:00.000Z",
+    "m": 20
+   },
+   {
+    "date": "2026-08-14T16:00:00.000Z",
+    "m": 33
+   },
+   {
+    "date": "2026-08-15T16:00:00.000Z",
+    "m": 9
+   },
+   {
+    "date": "2026-08-16T16:00:00.000Z",
+    "m": 14
+   },
+   {
+    "date": "2026-08-17T16:00:00.000Z",
+    "m": 11
+   },
+   {
+    "date": "2026-08-18T16:00:00.000Z",
+    "m": 23
+   },
+   {
+    "date": "2026-08-19T16:00:00.000Z",
+    "m": 8
+   },
+   {
+    "date": "2026-08-20T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-08-21T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-08-22T16:00:00.000Z",
+    "m": 21
+   },
+   {
+    "date": "2026-08-23T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-08-24T16:00:00.000Z",
+    "m": 20
+   },
+   {
+    "date": "2026-08-25T16:00:00.000Z",
+    "m": 29
+   },
+   {
+    "date": "2026-08-26T16:00:00.000Z",
+    "m": 12
+   },
+   {
+    "date": "2026-08-27T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-08-28T16:00:00.000Z",
+    "m": 14
+   },
+   {
+    "date": "2026-08-29T16:00:00.000Z",
+    "m": 17
+   },
+   {
+    "date": "2026-08-30T16:00:00.000Z",
+    "m": 32
+   },
+   {
+    "date": "2026-08-31T16:00:00.000Z",
+    "m": 18
+   },
+   {
+    "date": "2026-09-01T16:00:00.000Z",
+    "m": 37
+   },
+   {
+    "date": "2026-09-02T16:00:00.000Z",
+    "m": 36
+   },
+   {
+    "date": "2026-09-03T16:00:00.000Z",
+    "m": 14
+   },
+   {
+    "date": "2026-09-04T16:00:00.000Z",
+    "m": 20
+   },
+   {
+    "date": "2026-09-05T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-09-06T16:00:00.000Z",
+    "m": 11
+   },
+   {
+    "date": "2026-09-07T16:00:00.000Z",
+    "m": 21
+   },
+   {
+    "date": "2026-09-08T16:00:00.000Z",
+    "m": 8
+   },
+   {
+    "date": "2026-09-09T16:00:00.000Z",
+    "m": 29
+   },
+   {
+    "date": "2026-09-10T16:00:00.000Z",
+    "m": 38
+   },
+   {
+    "date": "2026-09-11T16:00:00.000Z",
+    "m": 21
+   },
+   {
+    "date": "2026-09-12T16:00:00.000Z",
+    "m": 21
+   },
+   {
+    "date": "2026-09-13T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-09-14T16:00:00.000Z",
+    "m": 21
+   },
+   {
+    "date": "2026-09-15T16:00:00.000Z",
+    "m": 14
+   },
+   {
+    "date": "2026-09-16T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-09-17T16:00:00.000Z",
+    "m": 15
+   },
+   {
+    "date": "2026-09-18T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-09-19T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-09-20T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-09-21T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-09-22T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-09-23T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-09-24T16:00:00.000Z",
+    "m": 25
+   },
+   {
+    "date": "2026-09-25T16:00:00.000Z",
+    "m": 17
+   },
+   {
+    "date": "2026-09-26T16:00:00.000Z",
+    "m": 13
+   },
+   {
+    "date": "2026-09-27T16:00:00.000Z",
+    "m": 29
+   },
+   {
+    "date": "2026-09-28T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-09-29T16:00:00.000Z",
+    "m": 39
+   },
+   {
+    "date": "2026-09-30T16:00:00.000Z",
+    "m": 18
+   },
+   {
+    "date": "2026-10-01T16:00:00.000Z",
+    "m": 21
+   },
+   {
+    "date": "2026-10-02T16:00:00.000Z",
+    "m": 40
+   },
+   {
+    "date": "2026-10-03T16:00:00.000Z",
+    "m": 36
+   },
+   {
+    "date": "2026-10-04T16:00:00.000Z",
+    "m": 22
+   },
+   {
+    "date": "2026-10-05T16:00:00.000Z",
+    "m": 33
+   },
+   {
+    "date": "2026-10-06T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-10-07T16:00:00.000Z",
+    "m": 7
+   },
+   {
+    "date": "2026-10-08T16:00:00.000Z",
+    "m": 30
+   },
+   {
+    "date": "2026-10-09T16:00:00.000Z",
+    "m": 28
+   },
+   {
+    "date": "2026-10-10T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-10-11T16:00:00.000Z",
+    "m": 34
+   },
+   {
+    "date": "2026-10-12T16:00:00.000Z",
+    "m": 7
+   },
+   {
+    "date": "2026-10-13T16:00:00.000Z",
+    "m": 7
+   },
+   {
+    "date": "2026-10-14T16:00:00.000Z",
+    "m": 34
+   },
+   {
+    "date": "2026-10-15T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-10-16T16:00:00.000Z",
+    "m": 23
+   },
+   {
+    "date": "2026-10-17T16:00:00.000Z",
+    "m": 16
+   },
+   {
+    "date": "2026-10-18T16:00:00.000Z",
+    "m": 8
+   },
+   {
+    "date": "2026-10-19T16:00:00.000Z",
+    "m": 14
+   },
+   {
+    "date": "2026-10-20T16:00:00.000Z",
+    "m": 33
+   },
+   {
+    "date": "2026-10-21T16:00:00.000Z",
+    "m": 12
+   },
+   {
+    "date": "2026-10-22T16:00:00.000Z",
+    "m": 27
+   },
+   {
+    "date": "2026-10-23T16:00:00.000Z",
+    "m": 20
+   },
+   {
+    "date": "2026-10-24T16:00:00.000Z",
+    "m": 22
+   },
+   {
+    "date": "2026-10-25T16:00:00.000Z",
+    "m": 6
+   },
+   {
+    "date": "2026-10-26T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-10-27T16:00:00.000Z",
+    "m": 31
+   },
+   {
+    "date": "2026-10-28T16:00:00.000Z",
+    "m": 38
+   },
+   {
+    "date": "2026-10-29T16:00:00.000Z",
+    "m": 28
+   },
+   {
+    "date": "2026-10-30T16:00:00.000Z",
+    "m": 18
+   },
+   {
+    "date": "2026-10-31T16:00:00.000Z",
+    "m": 36
+   },
+   {
+    "date": "2026-11-01T16:00:00.000Z",
+    "m": 8
+   },
+   {
+    "date": "2026-11-02T16:00:00.000Z",
+    "m": 16
+   },
+   {
+    "date": "2026-11-03T16:00:00.000Z",
+    "m": 26
+   },
+   {
+    "date": "2026-11-04T16:00:00.000Z",
+    "m": 19
+   },
+   {
+    "date": "2026-11-05T16:00:00.000Z",
+    "m": 37
+   },
+   {
+    "date": "2026-11-06T16:00:00.000Z",
+    "m": 20
+   },
+   {
+    "date": "2026-11-07T16:00:00.000Z",
+    "m": 37
+   },
+   {
+    "date": "2026-11-08T16:00:00.000Z",
+    "m": 23
+   },
+   {
+    "date": "2026-11-09T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-11-10T16:00:00.000Z",
+    "m": 22
+   },
+   {
+    "date": "2026-11-11T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-11-12T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-11-13T16:00:00.000Z",
+    "m": 23
+   },
+   {
+    "date": "2026-11-14T16:00:00.000Z",
+    "m": 33
+   },
+   {
+    "date": "2026-11-15T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-11-16T16:00:00.000Z",
+    "m": 40
+   },
+   {
+    "date": "2026-11-17T16:00:00.000Z",
+    "m": 34
+   },
+   {
+    "date": "2026-11-18T16:00:00.000Z",
+    "m": 9
+   },
+   {
+    "date": "2026-11-19T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-11-20T16:00:00.000Z",
+    "m": 28
+   },
+   {
+    "date": "2026-11-21T16:00:00.000Z",
+    "m": 32
+   },
+   {
+    "date": "2026-11-22T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-11-23T16:00:00.000Z",
+    "m": 21
+   },
+   {
+    "date": "2026-11-24T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-11-25T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-11-26T16:00:00.000Z",
+    "m": 19
+   },
+   {
+    "date": "2026-11-27T16:00:00.000Z",
+    "m": 40
+   },
+   {
+    "date": "2026-11-28T16:00:00.000Z",
+    "m": 0
+   },
+   {
+    "date": "2026-11-29T16:00:00.000Z",
+    "m": 15
+   },
+   {
+    "date": "2026-11-30T16:00:00.000Z",
+    "m": 15
+   },
+   {
+    "date": "2026-12-01T16:00:00.000Z",
+    "m": 26
+   },
+   {
+    "date": "2026-12-02T16:00:00.000Z",
+    "m": 31
+   },
+   {
+    "date": "2026-12-03T16:00:00.000Z",
+    "m": 12
+   },
+   {
+    "date": "2026-12-04T16:00:00.000Z",
+    "m": 20
+   },
+   {
+    "date": "2026-12-05T16:00:00.000Z",
+    "m": 24
+   },
+   {
+    "date": "2026-12-06T16:00:00.000Z",
+    "m": 17
+   },
+   {
+    "date": "2026-12-07T16:00:00.000Z",
+    "m": 28
+   },
+   {
+    "date": "2026-12-08T16:00:00.000Z",
+    "m": 22
+   },
+   {
+    "date": "2026-12-09T16:00:00.000Z",
+    "m": 25
+   },
+   {
+    "date": "2026-12-10T16:00:00.000Z",
+    "m": 12
+   }
+  ]
+ },
+ "REVIEW": {
+  "id": "s-20261211-1932",
+  "title": "日常闲聊 · 小枫",
+  "scenario": "free_talk",
+  "character": "maple",
+  "mode": "coach",
+  "level": "B1",
+  "date": "12 月 11 日 19:32",
+  "durationMin": 14,
+  "words": 486,
+  "turns": 18,
+  "overall": 76,
+  "cefr": "B1+",
+  "delta": 4,
+  "summary": "表达意愿很强，话题能主动展开，比上周停顿明显少了。最值得改的是过去时（3 次）和 very + 动词 这类中式搭配；think 的 /θ/ 还会读成 /s/。",
+  "scores": [
+   {
+    "key": "pron",
+    "label": "发音",
+    "value": 82,
+    "delta": 3
+   },
+   {
+    "key": "flu",
+    "label": "流利度",
+    "value": 71,
+    "delta": 6
+   },
+   {
+    "key": "gram",
+    "label": "语法",
+    "value": 64,
+    "delta": -2
+   },
+   {
+    "key": "vocab",
+    "label": "词汇",
+    "value": 74,
+    "delta": 1
+   }
+  ],
+  "fluency": {
+   "wpm": 108,
+   "wpmTarget": [
+    120,
+    150
+   ],
+   "pauses": 14,
+   "avgPause": 1.6,
+   "longestRun": 18,
+   "fillers": [
+    {
+     "w": "um",
+     "n": 9
+    },
+    {
+     "w": "like",
+     "n": 4
+    },
+    {
+     "w": "you know",
+     "n": 2
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "id": "c1",
+    "turn": 2,
+    "category": [
+     "tense",
+     "collocation"
+    ],
+    "original": "I have a meeting with my boss this morning and he very like my idea.",
+    "natural": "I had a meeting with my boss this morning, and he really liked my idea.",
+    "explain": "this morning 已经过去，用过去时 had / liked；“很喜欢”不能说 very like，要用 really like 或 like … a lot。",
+    "words": [
+     [
+      "I",
+      96
+     ],
+     [
+      "have",
+      88
+     ],
+     [
+      "a",
+      95
+     ],
+     [
+      "meeting",
+      91
+     ],
+     [
+      "with",
+      70
+     ],
+     [
+      "my",
+      97
+     ],
+     [
+      "boss",
+      84
+     ],
+     [
+      "this",
+      58
+     ],
+     [
+      "morning",
+      90
+     ],
+     [
+      "and",
+      93
+     ],
+     [
+      "he",
+      95
+     ],
+     [
+      "very",
+      62
+     ],
+     [
+      "like",
+      89
+     ],
+     [
+      "my",
+      96
+     ],
+     [
+      "idea",
+      87
+     ]
+    ],
+    "phonemes": {
+     "this": {
+      "ipa": "/ðɪs/",
+      "heard": "/dɪs/",
+      "tip": "舌尖轻放上下齿之间送气，不要发成 /d/。"
+     },
+     "very": {
+      "ipa": "/ˈveri/",
+      "heard": "/ˈweri/",
+      "tip": "/v/ 上齿轻触下唇，振动声带；不是 /w/。"
+     },
+     "with": {
+      "ipa": "/wɪð/",
+      "heard": "/wɪz/",
+      "tip": "结尾 /ð/ 舌尖要出来。"
+     }
+    },
+    "yourAudio": 3.8,
+    "nativeAudio": 3.4
+   },
+   {
+    "id": "c2",
+    "turn": 4,
+    "category": [
+     "word_order",
+     "agreement"
+    ],
+    "original": "Is about make our app more faster for the old people.",
+    "natural": "It's about making our app faster for older users.",
+    "explain": "英语句子不能省主语，要说 It's about；about 后接动名词 making；faster 已是比较级，不再加 more；the old people 略失礼，产品语境说 older users。",
+    "words": [
+     [
+      "Is",
+      80
+     ],
+     [
+      "about",
+      92
+     ],
+     [
+      "make",
+      85
+     ],
+     [
+      "our",
+      74
+     ],
+     [
+      "app",
+      90
+     ],
+     [
+      "more",
+      93
+     ],
+     [
+      "faster",
+      81
+     ],
+     [
+      "for",
+      95
+     ],
+     [
+      "the",
+      90
+     ],
+     [
+      "old",
+      77
+     ],
+     [
+      "people",
+      86
+     ]
+    ],
+    "phonemes": {
+     "our": {
+      "ipa": "/ˈaʊər/",
+      "heard": "/ɔː/",
+      "tip": "双元音 /aʊ/ 要滑动：从 a 滑到 u。"
+     },
+     "old": {
+      "ipa": "/oʊld/",
+      "heard": "/ɔːd/",
+      "tip": "/oʊ/ 收尾带圆唇，结尾 /ld/ 的 l 要有。"
+     }
+    },
+    "yourAudio": 3.1,
+    "nativeAudio": 2.6
+   },
+   {
+    "id": "c3",
+    "turn": 8,
+    "category": [
+     "chinglish"
+    ],
+    "original": "I think this can let users feel more comfortable.",
+    "natural": "I think this will make users feel more comfortable.",
+    "explain": "“让某人感觉…”用 make sb. feel，let 是“允许”。这里说的是结果，用 will 比 can 更自然。",
+    "words": [
+     [
+      "I",
+      97
+     ],
+     [
+      "think",
+      54
+     ],
+     [
+      "this",
+      72
+     ],
+     [
+      "can",
+      90
+     ],
+     [
+      "let",
+      88
+     ],
+     [
+      "users",
+      83
+     ],
+     [
+      "feel",
+      91
+     ],
+     [
+      "more",
+      94
+     ],
+     [
+      "comfortable",
+      61
+     ]
+    ],
+    "phonemes": {
+     "think": {
+      "ipa": "/θɪŋk/",
+      "heard": "/sɪŋk/",
+      "tip": "/θ/ 是清辅音：舌尖在齿间吹气，不是 /s/。"
+     },
+     "comfortable": {
+      "ipa": "/ˈkʌmftəbl/",
+      "heard": "/kʌmˈfɔːteɪbl/",
+      "tip": "重音在第一个音节，中间的 or 弱读几乎不发音。"
+     }
+    },
+    "yourAudio": 3.2,
+    "nativeAudio": 2.9
+   },
+   {
+    "id": "c4",
+    "turn": 12,
+    "category": [
+     "preposition"
+    ],
+    "original": "We discussed about the budget for next quarter.",
+    "natural": "We discussed the budget for next quarter.",
+    "explain": "discuss 是及物动词，直接接宾语，不加 about（talk about 才要 about）。",
+    "words": [
+     [
+      "We",
+      95
+     ],
+     [
+      "discussed",
+      69
+     ],
+     [
+      "about",
+      92
+     ],
+     [
+      "the",
+      94
+     ],
+     [
+      "budget",
+      88
+     ],
+     [
+      "for",
+      96
+     ],
+     [
+      "next",
+      90
+     ],
+     [
+      "quarter",
+      79
+     ]
+    ],
+    "phonemes": {
+     "discussed": {
+      "ipa": "/dɪˈskʌst/",
+      "heard": "/dɪˈskʌs/",
+      "tip": "过去式结尾 -ed 这里读 /t/，别吞掉。"
+     }
+    },
+    "yourAudio": 2.7,
+    "nativeAudio": 2.3
+   }
+  ],
+  "tips": [
+   "讲过去的事先锁定时间词（this morning / last week），说动词前停半拍，把过去式说完整。",
+   "把 really liked / make users feel / discuss the budget 各造 2 个和你工作有关的句子，大声跟读 3 遍。",
+   "卡壳时用 Let me think… / The thing is… 代替 um，下次目标：um 少于 5 次。"
+  ],
+  "targetsUsed": [
+   {
+    "text": "look forward to doing",
+    "ok": true
+   },
+   {
+    "text": "make a decision",
+    "ok": false
+   }
+  ]
+ },
+ "REVIEW_IELTS": {
+  "id": "s-20261209-2110",
+  "title": "雅思口语模考 · 阿青",
+  "scenario": "ielts",
+  "character": "sage",
+  "mode": "coach",
+  "level": "B2",
+  "band": 6,
+  "bands": [
+   {
+    "key": "FC",
+    "label": "流利与连贯",
+    "value": 6
+   },
+   {
+    "key": "LR",
+    "label": "词汇丰富度",
+    "value": 6
+   },
+   {
+    "key": "GRA",
+    "label": "语法多样与准确",
+    "value": 5.5
+   },
+   {
+    "key": "P",
+    "label": "发音",
+    "value": 6.5
+   }
+  ]
+ },
+ "SCENARIOS": [
+  {
+   "key": "free_talk",
+   "icon": "coffee",
+   "title": "日常闲聊",
+   "en": "Free Talk",
+   "sub": "爱好、日常、周末计划"
+  },
+  {
+   "key": "ielts",
+   "icon": "exam",
+   "title": "雅思口语模考",
+   "en": "IELTS Speaking",
+   "sub": "Part 1 / 2 / 3 · 计时 · band 估分",
+   "isNew": true,
+   "timed": true
+  },
+  {
+   "key": "tech_interview",
+   "icon": "briefcase",
+   "title": "求职面试",
+   "en": "Job Interview",
+   "sub": "技术面 + STAR 行为面试",
+   "isNew": true
+  },
+  {
+   "key": "academic_defense",
+   "icon": "cap",
+   "title": "学术答辩",
+   "en": "Thesis Defense",
+   "sub": "陈述研究、回应质疑",
+   "isNew": true
+  },
+  {
+   "key": "conference",
+   "icon": "podium",
+   "title": "学术会议",
+   "en": "Conference Q&A",
+   "sub": "报告后提问、茶歇社交",
+   "isNew": true
+  },
+  {
+   "key": "work_standup",
+   "icon": "standup",
+   "title": "职场站会",
+   "en": "Work Standup",
+   "sub": "进度、阻塞、优先级"
+  },
+  {
+   "key": "travel_daily",
+   "icon": "plane",
+   "title": "旅行与生活",
+   "en": "Travel & Daily Life",
+   "sub": "点餐、酒店、问路"
+  },
+  {
+   "key": "small_talk",
+   "icon": "people",
+   "title": "社交破冰",
+   "en": "Small Talk",
+   "sub": "活动、咖啡厅闲聊"
+  },
+  {
+   "key": "custom",
+   "icon": "wand",
+   "title": "自定义场景",
+   "en": "Custom",
+   "sub": "一句话描述你想练的",
+   "isNew": true
+  }
+ ],
+ "SESSIONS": [
+  {
+   "id": "s-20261211-1932",
+   "date": "今天 19:32",
+   "scenario": "日常闲聊",
+   "char": "maple",
+   "mode": "coach",
+   "min": 14,
+   "score": 76,
+   "errors": 4
+  },
+  {
+   "id": "s-20261210-2205",
+   "date": "昨天 22:05",
+   "scenario": "职场站会",
+   "char": "sage",
+   "mode": "coach",
+   "min": 11,
+   "score": 72,
+   "errors": 5
+  },
+  {
+   "id": "s-20261210-1240",
+   "date": "昨天 12:40",
+   "scenario": "日常闲聊",
+   "char": "iris",
+   "mode": "duplex",
+   "min": 8,
+   "score": 69,
+   "errors": 6
+  },
+  {
+   "id": "s-20261209-2110",
+   "date": "12 月 9 日 21:10",
+   "scenario": "雅思口语模考",
+   "char": "sage",
+   "mode": "coach",
+   "min": 16,
+   "band": 6,
+   "errors": 7
+  },
+  {
+   "id": "s-20261208-2032",
+   "date": "12 月 8 日 20:32",
+   "scenario": "社交破冰",
+   "char": "tide",
+   "mode": "coach",
+   "min": 13,
+   "score": 71,
+   "errors": 4
+  },
+  {
+   "id": "s-20261206-2150",
+   "date": "12 月 6 日 21:50",
+   "scenario": "求职面试 · STAR",
+   "char": "maple",
+   "mode": "coach",
+   "min": 22,
+   "score": 68,
+   "errors": 9
+  }
+ ],
+ "SRS_ERRORS": [
+  {
+   "id": "e1",
+   "type": "error",
+   "category": "collocation",
+   "prompt": "他很喜欢我的点子。",
+   "yourSaid": "He very like my idea.",
+   "answer": "He really liked my idea.",
+   "explain": "very 不能直接修饰动词；this morning 发生的事用过去时。",
+   "source": "日常闲聊 · 12 月 11 日",
+   "state": "learning",
+   "reps": 1,
+   "due": "今天"
+  },
+  {
+   "id": "e2",
+   "type": "error",
+   "category": "preposition",
+   "prompt": "我们讨论了下季度的预算。",
+   "yourSaid": "We discussed about the budget.",
+   "answer": "We discussed the budget for next quarter.",
+   "explain": "discuss 直接接宾语，不加 about。",
+   "source": "职场站会 · 12 月 10 日",
+   "state": "review",
+   "reps": 3,
+   "due": "今天"
+  },
+  {
+   "id": "e3",
+   "type": "error",
+   "category": "tense",
+   "prompt": "我期待下周见到你。",
+   "yourSaid": "I look forward to see you next week.",
+   "answer": "I'm looking forward to seeing you next week.",
+   "explain": "look forward to 的 to 是介词，后面接 doing。",
+   "source": "社交破冰 · 12 月 8 日",
+   "state": "review",
+   "reps": 4,
+   "due": "今天"
+  },
+  {
+   "id": "e4",
+   "type": "error",
+   "category": "chinglish",
+   "prompt": "这能让用户感觉更舒服。",
+   "yourSaid": "This can let users feel more comfortable.",
+   "answer": "This will make users feel more comfortable.",
+   "explain": "“让某人感觉”用 make sb. feel。",
+   "source": "日常闲聊 · 12 月 11 日",
+   "state": "new",
+   "reps": 0,
+   "due": "今天"
+  },
+  {
+   "id": "e5",
+   "type": "error",
+   "category": "article",
+   "prompt": "我昨天面试了一家创业公司。",
+   "yourSaid": "I had interview with startup yesterday.",
+   "answer": "I had an interview with a startup yesterday.",
+   "explain": "可数名词单数前要有冠词。",
+   "source": "求职面试 · 12 月 6 日",
+   "state": "mastered",
+   "reps": 6,
+   "due": "12 月 28 日"
+  }
+ ],
+ "SRS_INTERVALS": [
+  {
+   "key": "again",
+   "label": "忘了",
+   "hint": "1 分钟"
+  },
+  {
+   "key": "hard",
+   "label": "模糊",
+   "hint": "1 天"
+  },
+  {
+   "key": "good",
+   "label": "记得",
+   "hint": "3 天"
+  },
+  {
+   "key": "easy",
+   "label": "很熟",
+   "hint": "7 天"
+  }
+ ],
+ "SRS_VOCAB": [
+  {
+   "id": "v1",
+   "type": "vocab",
+   "word": "thoughtful",
+   "ipa": "/ˈθɔːtfl/",
+   "pos": "adj.",
+   "zh": "体贴的；深思熟虑的",
+   "ex": "That's such a thoughtful goal.",
+   "source": "小枫说的",
+   "state": "new",
+   "due": "今天"
+  },
+  {
+   "id": "v2",
+   "type": "vocab",
+   "word": "make up my mind",
+   "ipa": "/meɪk ʌp maɪ maɪnd/",
+   "pos": "phr.",
+   "zh": "下定决心；想好",
+   "ex": "I haven't made up my mind yet.",
+   "source": "帮我说",
+   "state": "learning",
+   "due": "今天"
+  },
+  {
+   "id": "v3",
+   "type": "vocab",
+   "word": "bottleneck",
+   "ipa": "/ˈbɑːtlnek/",
+   "pos": "n.",
+   "zh": "瓶颈",
+   "ex": "The database is the main bottleneck.",
+   "source": "职场站会",
+   "state": "review",
+   "due": "今天"
+  }
+ ],
+ "TODAY": {
+  "goalMin": 20,
+  "doneMin": 12,
+  "streak": 12,
+  "bestStreak": 21,
+  "week": [
+   1,
+   1,
+   1,
+   1,
+   0.6,
+   0,
+   0
+  ],
+  "dueErrors": 8,
+  "dueVocab": 5,
+  "targetExpressions": [
+   {
+    "text": "look forward to doing",
+    "from": "I look forward to see you",
+    "used": true
+   },
+   {
+    "text": "make a decision",
+    "from": "do a decision",
+    "used": false
+   },
+   {
+    "text": "be used to doing",
+    "from": "I used to working late",
+    "used": false
+   }
+  ]
+ }
+}

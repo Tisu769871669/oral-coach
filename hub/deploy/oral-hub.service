@@ -1,0 +1,31 @@
+# /etc/systemd/system/oral-hub.service
+# oral-hub: one uvicorn worker on 127.0.0.1:8795 behind the Cloudflare tunnel.
+# Paths assume the repo is checked out at /opt/oral-coach (see docs/deploy.md).
+[Unit]
+Description=oral-coach v4 hub (oral.example.com)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=oral
+Group=oral
+WorkingDirectory=/opt/oral-coach/hub
+EnvironmentFile=/etc/oral-hub/oral-hub.env
+ExecStart=/opt/oral-coach/hub/.venv/bin/python -m oral_hub
+Restart=on-failure
+RestartSec=5
+# colab-autolab starts a detached keepalive supervisor per Colab job. Keep it alive across hub
+# restarts: on start the hub reconciles with the runner and adopts or stops every job itself.
+KillMode=process
+TimeoutStopSec=20
+# hardening that does not get in the way of rclone / colab-autolab (they write under $HOME)
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+UMask=0077
+StateDirectory=oral-hub
+StateDirectoryMode=0700
+
+[Install]
+WantedBy=multi-user.target

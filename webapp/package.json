@@ -1,0 +1,16 @@
+{
+  "name": "oral-coach-webapp",
+  "private": true,
+  "description": "oral-coach v4 PWA. No build step: the browser loads webapp/ as-is. Node is only used for the release stamp, the dev fake hub and the Playwright smoke tests.",
+  "type": "module",
+  "scripts": {
+    "release": "node tools/release.mjs",
+    "check": "node tools/release.mjs --check",
+    "dev": "node dev/fake_hub.mjs",
+    "test": "node tools/release.mjs --check && playwright test",
+    "dist": "node tools/dist.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.0"
+  }
+}
