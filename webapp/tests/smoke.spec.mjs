@@ -58,7 +58,7 @@ test("首次设置口令：设置码 + 新口令两遍 → 直接登录；之后
   await shot(page, "10b-settings-change-password", ti);
   await page.fill("#cp-cur", "my own long passphrase");
   await page.locator('.pw-form [type="submit"]').click();
-  await expect(page.locator(".toast").last()).toContainText("口令已修改");
+  await expect(page.locator(".toast", { hasText: "口令已修改" })).toBeVisible();
 });
 
 test("首页（引擎未开）：悬浮条不挡可点元素，选角色/场景写回设置", async ({ page }, ti) => {
@@ -136,7 +136,7 @@ test("启动引擎：排队 → 申卡 → 装依赖 → 权重 → 预热 → �
   await pinEngine({ state: "warming", progress: 0.4, pinned: false });
   // the fake runs the warmup stage to the end → ready + notice, CTA becomes “开始通话”
   await expect(page.locator(".engine-chip")).toHaveAttribute("data-engine", "ready", { timeout: 15000 });
-  await expect(page.locator(".toast")).toContainText("对话引擎已就绪");
+  await expect(page.locator(".toast", { hasText: "对话引擎已就绪" })).toBeVisible();
   await expect(page.locator('[data-slot="cta"] a[data-start]')).toBeVisible();
   await shot(page, "03b-engine-ready", ti);
 });
@@ -245,7 +245,7 @@ test("通话：Duplex 下帮我说置灰，实时性指示", async ({ page }, ti
   await emit([{ type: "duplex_perf", rtf: 0.82, latency_ms: 240, mean_ms: 66, budget_ms: 80 }, { type: "duplex_text", role: "ai", text: "So what are you up to this weekend?" }]);
   await expect(page.locator(".rt-meter")).toHaveAttribute("data-rt", "ok");
   await page.locator('[data-action="help"]').click({ force: true }); // greyed out, but a tap explains why
-  await expect(page.locator(".toast").last()).toContainText("Duplex");
+  await expect(page.locator(".toast", { hasText: "Duplex" })).toBeVisible();
   await shot(page, "04k-call-duplex", ti);
 });
 

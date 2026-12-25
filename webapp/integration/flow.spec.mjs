@@ -166,7 +166,7 @@ test("一次完整使用：真 hub + 假引擎", async ({ page, context }, ti) =
     for (const want of ["排队", "申请 L4", "安装依赖", "加载模型权重", "模型预热"]) expect(labels, `stages seen: ${labels}`).toContain(want);
     await expect(page.locator(".sheet")).toContainText("对话引擎已就绪");
     await page.keyboard.press("Escape");
-    await expect(page.locator(".toast")).toContainText("对话引擎已就绪");
+    await expect(page.locator(".toast", { hasText: "对话引擎已就绪" })).toBeVisible();
     await expect(page.locator('[data-slot="cta"] a[data-start]')).toBeVisible();
     await shot("04b-engine-ready");
     const run = sql("SELECT state, stage, engine_url, gpu, env_file_deleted FROM engine_runs ORDER BY started_ts DESC LIMIT 1")[0];
@@ -330,7 +330,7 @@ test("一次完整使用：真 hub + 假引擎", async ({ page, context }, ti) =
     await expect(page.locator('[data-slot="current"]')).toContainText("当前口令不对");
     await page.fill("#cp-cur", PASS1);
     await page.locator('.pw-form [type="submit"]').click();
-    await expect(page.locator(".toast").last()).toContainText("口令已修改");
+    await expect(page.locator(".toast", { hasText: "口令已修改" })).toBeVisible();
     await shot("10b-settings-password-changed");
   });
 
