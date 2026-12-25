@@ -57,19 +57,19 @@ def _run(cmd: list[str], *, check: bool = True, log: Log = print) -> int:
     return subprocess.run(cmd, check=check).returncode
 
 
-def pip_install_cmd(packages: list[str], *, which: Callable[[str], str | None] = shutil.which) -> list[str]:
+def pip_install_cmd(packages: list[str], *, which: Callable[[str], str | None] | None = None) -> list[str]:
     """``uv pip install --system`` when uv is available (several times faster on Colab), else pip."""
-    if which("uv"):
+    if (which or shutil.which)("uv"):
         return ["uv", "pip", "install", "--system", "-q", *packages]
     return [sys.executable, "-m", "pip", "install", "-q", *packages]
 
 
-def ensure_uv(run: Callable[[list[str]], int] | None = None, *, which: Callable[[str], str | None] = shutil.which,
+def ensure_uv(run: Callable[[list[str]], int] | None = None, *, which: Callable[[str], str | None] | None = None,
               log: Log = print) -> bool:
-    if which("uv"):
+    if (which or shutil.which)("uv"):
         return True
     runner = run or (lambda cmd: _run(cmd, check=False, log=log))
-    return runner([sys.executable, "-m", "pip", "install", "-q", "uv"]) == 0 and bool(which("uv"))
+    return runner([sys.executable, "-m", "pip", "install", "-q", "uv"]) == 0 and bool((which or shutil.which)("uv"))
 
 
 # --------------------------------------------------------------------------- step 1

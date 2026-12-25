@@ -81,8 +81,8 @@ def probe_imports(specs: Iterable[str], *, python: str = sys.executable, timeout
     return {s: f"probe crashed: {tail[0][:200]}" for s in specs}
 
 
-def uninstall_cmd(packages: list[str], *, which: Callable[[str], str | None] = shutil.which) -> list[str]:
-    if which("uv"):
+def uninstall_cmd(packages: list[str], *, which: Callable[[str], str | None] | None = None) -> list[str]:
+    if (which or shutil.which)("uv"):
         return ["uv", "pip", "uninstall", "--system", *packages]
     return [sys.executable, "-m", "pip", "uninstall", "-y", "-q", *packages]
 
@@ -91,7 +91,7 @@ def repair_torch_companions(
     run: Callable[[list[str]], int],
     *,
     probe: Probe = probe_imports,
-    which: Callable[[str], str | None] = shutil.which,
+    which: Callable[[str], str | None] | None = None,
     log: Log = print,
 ) -> list[str]:
     """Uninstall torchvision / torchaudio / torchcodec builds that no longer import. Returns them."""

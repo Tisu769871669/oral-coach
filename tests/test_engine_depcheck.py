@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import sys
 from types import SimpleNamespace
+
+import pytest
 
 from oral_coach.engine.depcheck import (
     ASSESS_MODULES,
@@ -76,13 +79,14 @@ def test_self_check_groups_and_summary() -> None:
     assert "torch" in ASSESS_MODULES
 
 
-def test_step2_install_runs_the_repair(monkeypatch) -> None:
+@pytest.mark.parametrize("has_uv", [True, False])
+def test_step2_install_runs_the_repair(monkeypatch, has_uv: bool) -> None:
     from oral_coach.engine import bootstrap
 
     cmds: list[list[str]] = []
     cfg = SimpleNamespace(gpu=SimpleNamespace(tier=SimpleNamespace(value="CPU")),
                           duplex=SimpleNamespace(enabled=True, backend="moshi"))
-    monkeypatch.setattr(bootstrap.shutil, "which", lambda n: "/usr/bin/uv" if n == "uv" else None)
+    monkeypatch.setattr(bootstrap.shutil, "which", lambda n: "/usr/bin/uv" if n == "uv" and has_uv else None)
     import oral_coach.install as install
 
     monkeypatch.setattr(install, "install_llama_cpp_python", lambda **kw: "cpu")
@@ -95,5 +99,6 @@ def test_step2_install_runs_the_repair(monkeypatch) -> None:
         return 0
 
     bootstrap.step2_install(cfg, run=run, log=lambda m: None, probe=lambda s: {x: state.get(x, "missing") for x in s})
-    assert cmds[-1] == ["uv", "pip", "uninstall", "--system", "torchvision"]
+    pip = [sys.executable, "-m", "pip"]
+    assert cmds[-1] == (["uv", "pip", "uninstall", "--system"] if has_uv else [*pip, "uninstall", "-y", "-q"]) + ["torchvision"]
     assert any("moshi>=0.2.10" in c for c in cmds)  # duplex packages were installed before the repair

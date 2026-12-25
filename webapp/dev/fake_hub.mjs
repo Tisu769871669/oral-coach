@@ -721,8 +721,9 @@ async function devApi(req, res, url) {
   const b = (await readJson(req)) || {};
   if (url.pathname === "/__dev/reset") { reset(b); pushStatus(); return send(res, 200, { ok: true }); }
   if (url.pathname === "/__dev/engine") {
-    const keepToken = S.engine.client_token;
+    const { client_token: keepToken, engine_id: sameId } = S.engine;
     S.engine = engineState(b.state || "off", { ...b, pinned: b.pinned !== false });
+    if (sameId && S.engine.engine_id) S.engine.engine_id = sameId; // the same engine moving on, like the real hub
     if (keepToken && S.engine.client_token == null && (b.state === "ready")) S.engine.client_token = keepToken;
     pushStatus();
     return send(res, 200, snapshot());

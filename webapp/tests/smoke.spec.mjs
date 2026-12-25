@@ -141,6 +141,22 @@ test("启动引擎：排队 → 申卡 → 装依赖 → 权重 → 预热 → �
   await shot(page, "03b-engine-ready", ti);
 });
 
+test("启动请求的应答比进度推送晚到：不能把进度退回“排队”", async ({ page }) => {
+  await login(page);
+  await page.route("**/api/engine/start", async (route) => {
+    const response = await route.fetch(); // the hub has started; hold its answer back
+    await pinEngine({ state: "starting", stage: "weights", progress: 0.6 });
+    await page.waitForFunction(() => window.__oc.store.engine.stage === "weights");
+    await route.fulfill({ response });
+  });
+  const answered = page.waitForResponse((r) => r.url().endsWith("/api/engine/start"));
+  await page.locator('[data-action="engine-start"]:visible').first().click();
+  await (await answered).finished();
+  await page.waitForTimeout(300); // give the late answer time to do harm
+  await page.locator(".engine-chip").click();
+  await expect(page.locator('.sheet .step[aria-current="step"]')).toContainText("加载模型权重");
+});
+
 test("引擎各种异常状态：GPU 被占 / 失败 / 重连 / 关机中", async ({ page }, ti) => {
   await login(page);
   for (const st of ["busy", "error", "reconnecting", "stopping"]) {

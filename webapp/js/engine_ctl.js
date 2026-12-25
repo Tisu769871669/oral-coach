@@ -68,6 +68,12 @@ function pollStatus() {
   return hub.engineStatus().then((s) => { if (lastPush <= t0) applySnapshot(s); });
 }
 let wantNotify = false;
+/** Reply to a start / connect request sent at `t0`: dropped if an SSE status about the same
+ *  engine overtook it, or a late “queue” would push the progress back. */
+function applyReply(t0, s) {
+  if (lastPush > t0 && s.engine_id && s.engine_id === store.engine.engine_id) return;
+  applySnapshot(s);
+}
 
 /** Start following the hub's engine state (after login). Idempotent. */
 export function followEngine() {
@@ -101,8 +107,9 @@ export function stopFollowing() {
 export async function startEngine() {
   try {
     setEngine({ state: "starting", stage: "queue", progress: 0, error: null });
+    const t0 = performance.now();
     const r = await hub.engineStart();
-    applySnapshot({ state: "starting", stage: "queue", ...r });
+    applyReply(t0, { state: "starting", stage: "queue", ...r });
     return { ok: true };
   } catch (e) {
     if (e instanceof ApiError && e.code === "engine_busy") {
@@ -125,8 +132,9 @@ export async function stopEngine() {
 }
 
 export async function manualConnect(url, engineId) {
+  const t0 = performance.now();
   const r = await hub.engineManual(url, engineId);
-  applySnapshot({ state: "warming", ...r });
+  applyReply(t0, { state: "warming", ...r });
   return r;
 }
 
