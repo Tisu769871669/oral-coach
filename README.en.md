@@ -76,7 +76,7 @@ Web app (phone first; reviews work offline)
 
 ## How it was made
 
-Four versions between 10 and 12 December 2026: a chat page inside Colab, 3D character, 2D character, then today's phone web app with pronunciation scoring. I set the direction, the pass marks and the acceptance checks; most of the code was written by several AI agents working in parallel, then reviewed separately and fixed item by item.
+Four versions between 10 and 12 December 2026: a chat page inside Colab, 3D character, 2D character, then today's phone web app with pronunciation scoring. The result was then reviewed separately and fixed item by item.
 
 ## Licence
 
